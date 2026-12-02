@@ -11733,3 +11733,114 @@ papers:
     diversity of perspective, and clinical impact. Together, we will navigate new frontiers and shape a bright future for
     neurology with AI, where innovation drives better outcomes for all patients! Thank you for your support!'
   venue: AI in Neurology
+- title: Evaluation of “Sustainable Learning Spaces and Innovative Technologies in Education Workshop” in the Sustainable
+    Hybrid Classroom
+  date: 2024-12
+  url: https://avesis.deu.edu.tr/publication/details/55d15896-7407-489e-bd59-bb82e4acd04e/oai
+  category: method
+  subcategory: ''
+  authors:
+  - Lütfiye Özge Güney
+  - Şirin Nur Yacı
+  - Bahar Baran
+  abstract: In higher education, enhancing the quality of teaching by integrating innovative teaching methods and redesigning
+    current learning spaces is important for preparing students for the changing demands of future jobs. However, traditional
+    classroom settings, characterized by fixed layouts, limited technology types of equipment, low levels of technology use,
+    and unsustainable and outdated architectural designs, often inhibit the adoption of these innovative teaching approaches
+    into courses. Studies conducted so far have shown that implementing technology, pedagogy, or the interaction of both to
+    change the teaching styles of higher education institutions is being explored in the context of future learning environments.
+    Sustainability studies have also contributed to the knowledge of innovations related to sustainable campuses and buildings.
+    Future learning spaces are characterized by considering innovative pedagogy with technology in educational spaces. In
+    this study, by combining these technology integration studies in the field of educational sciences with sustainability
+    research in architecture, a sustainable hybrid learning space designed as a future classroom has been developed at Dokuz
+    Eylul University to serve stakeholders. The primary objective of this study is to implement the design in a real learning
+    environment and evaluate the impact of this novel learning space on both faculty members and students from different disciplines
+    through workshops conducted in the Sustainable Classroom in May 2024. The workshop for faculty members focused on training
+    participants in the use of sustainable and hybrid classroom environments, while the student workshop covered a range of
+    contemporary educational topics, including sustainability, collaboration and cooperation, multimedia in education, digital
+    content development, the Internet of Things (IoT), and artificial intelligence (AI). Data were collected using a 5-point
+    Likert-type scale as a training evaluation survey (How was your general knowledge level about …? and “Do you think that
+    the … training provided you with new knowledge and skills? Did the training increase your interest in …?”). The results
+    were analyzed with descriptive data analysis techniques. Among the faculty participants (n=15), 60% were female (n=9)
+    and 40% were male (n=6). As a result of the workshop organized in the sustainable hybrid classroom, it was revealed that
+    the knowledge level of the faculty members about the use of ecological classrooms and hybrid classrooms increased after
+    the training. In the student workshop (n=14), 71.4% were female (n=10), and 28.6% were male (n=4). The majority of students
+    found the training to be adequate, with content appropriately aligned with the training objectives. Their evaluations
+    of the material, as well as the methods and techniques used, were also favorable. Furthermore, participants’ interest
+    in the covered topics increased owing to the sustainable hybrid classroom. The results of this research underscore the
+    potential of such spaces to transform traditional educational settings into dynamic, future-oriented learning environments
+    that support both sustainability goals and innovative teaching practices, such as collaborative learning methods with
+    flexible participation options for students in higher education
+  venue: Dokuz Eylül University - AVESIS
+- title: Hugging Face Diffusers - Chapter 09
+  date: 2025-01
+  url: https://doi.org/10.22541/au.173627635.55731072/v1
+  category: method
+  subcategory: ''
+  authors:
+  - Paulo H. Leocadio
+  abstract: 'Chapter 9 – Build Your Own AlphaZero AIAlphaZero is one of the most significant advancements in artificial intelligence,
+    showing the immense potential of reinforcement learning techniques to address complex problems with superhuman efficiency.
+    By integrating Monte Carlo Tree Search (MCTS) with deep neural networks, AlphaZero transcends traditional AI limitations,
+    mastering games like chess, Go, and shogi. This chapter delves into AlphaZero’s theoretical framework, practical applications,
+    and broader implications, paving the way for advanced exploration of reinforcement learning models. The relevance of AlphaZeroAlphaZero,
+    a landmark AI developed by DeepMind, redefined strategic decision-making in games. Through self-play and without any reliance
+    on human data or pre-existing knowledge, it achieved mastery in chess, Go, and shogi. This chapter explores AlphaZero’s
+    architecture, practical implementation, and its applications extending beyond gaming. By the end, readers will grasp the
+    methodologies that underlie AlphaZero’s success and gain practical knowledge for implementing similar systems. In this
+    chapter, we will cover the following main topics:The History and Significance of AlphaZeroMonte Carlo Tree Search and
+    Its ApplicationsStep-by-Step Guide to Implementing AlphaZero for Connect4Advanced Applications of AlphaZeroStrategies
+    for Training and Evaluating AlphaZero in Complex EnvironmentsLearning ObjectivesBy the end of this chapter, readers will
+    be able to [1]:Understand the AlphaZero Framework: Understand its foundational concepts, including the unique integration
+    of neural networks with reinforcement learning. Apply Monte Carlo Tree Search (MCTS): Implement MCTS as a key part in
+    strategic decision-making algorithms. Develop AlphaZero for Specific Games: Follow step-by-step instructions to build
+    and train an AlphaZero-like model for the game of Connect4, with insights into adapting the method [2] for other games.
+    Explore Advanced Applications: Extend AlphaZero’s methodologies more complex games and real-world applications, illustrating
+    the versatility of reinforcement learning models. Evaluate Model Performance in Diverse Environments: Master the techniques
+    for training and evaluating reinforcement learning models in complex environments, ensuring robust performance and scalability.'
+  venue: Authorea
+- title: The Proceedings of the 65th International Conference of Scandinavian Simulation Society SIMS 2024 and the Second
+    SIMS-EUROSIM conference in Oulu, Finland September 11-12, 2024
+  date: 2024-01
+  url: https://ecp.ep.liu.se/index.php/sims/index
+  category: application
+  subcategory: ''
+  authors: []
+  abstract: 'The Second SIMS EUROSIM conference on Simulation and Modelling (SIMS EUROSIM 2024) and 65th SIMS conference on
+    Simulation and Modelling (SIMS 2024) were organized in Oulu, Finland. The background of this conference series is in the
+    65-years history of Scandinavian Simulation Society, SIMS. The first SIMS EUROSIM Conference was organized as a virtual
+    conference in 2021. The SIMS conferences are annual and every third of them is a joint SIMS EUROSIM conference. The Scandinavian
+    Simulation Society consists of members from five Nordic countries: Denmark, Finland, Norway, Sweden, and Iceland. The
+    goal of SIMS is to further develop the science and practice of modelling and simulation in all application areas and to
+    be a forum for information interchange between professionals and non-professionals in the Nordic countries. SIMS is a
+    member society of The Federation of European Simulation Societies (EUROSIM) was set up in 1989. The purpose of EUROSIM
+    is to provide a European forum for regional and national simulation societies to promote the advancement of modelling
+    and simulation in industry, research and development. EUROSIM consists of 17 European Simulation Societies. The Scandinavian
+    Simulation Society (SIMS) had the Annual Meetings during the conference. International Federation of Automatic Control
+    (IFAC) co-sponsored the conference via technical committees:  TC 3.2. Computational Intelligence in Control  TC 6.1.
+    Chemical Process Control  TC 6.2. Mining, Mineral and Metal Processing  TC 6.3. Power and Energy Systems  TC 6.4. Fault
+    Detection,Supervision&Safety of Techn. Processes-SAFEPROCESS The conference program consisted of keynote presentations,
+    regular presentations and a panel discussion. The call for papers resulted in 98 submissions prepared by 337 authors from
+    25 countries. Submissions were reviewed by six chairs, 26 IPC members and 21 international reviewers. Full articles were
+    selected on the grounds of academic merit and relevance to the conference theme. Each submission had 2-5 reviews and the
+    acceptance rate was 67% for the full articles. The proceedings include 66 articles prepared by 200 authors from 15 countries.
+    The keynotes are included as abstracts. The IFAC conference templates were used for the regular papers. The conference
+    covered broad aspects of simulation, modelling and optimization in engineering applications. The most active area, energy
+    systems, includes many articles on renewable energy, energy storage and power production. High number of contributions
+    are for the circular economy, where the focus is the CO2 capture and use, in the steel industry, where articles are in
+    thermodynamics and computational methods, and in the automation where advanced process control, parameter estimation,
+    process intensification and optimization are used in various application areas, including also mobile robots, warehouse
+    optimization and oil recovery. Other session topics include water treatment and nature-based solutions, biosystems, fluid
+    flow and heat transfer, transportation, machine learning, and modelling in process analysis and optimization. Panel discussion
+    was organized on future challenges and possibilities for simulation. The discussion focused on four areas: artificial
+    intelligence, importance of the expert or domain knowledge, requirements of data and use of written or spoken expert data.
+    Discussions emphasized using different forms of expertise together with the data-driven approaches. The audience had time
+    for two questions. The limitations on relying only on expert knowledge was the question. This risk can be avoided by following
+    mixtures of ideas also out of box. This answered the question of why to participate to the next SIMS? SIMS continues to
+    focus on different industrial and environmental applications, modelling and simulation tools and provides strong support
+    for PhD students continue for stimulating process development for model-based automation. We would like to express our
+    sincere thanks to the keynote speakers, authors, session chairs, members of the program committee and additional reviewers
+    who made this conference such an outstanding success. Finally, we hope that you will find the proceedings to be a valuable
+    resource in your professional, research, and educational activities whether you are a student, academic researcher, or
+    a practising professional.'
+  venue: NVA (Nasjonalt vitenarkiv)
