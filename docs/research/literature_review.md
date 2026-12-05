@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-11-27  
-**Corpus:** 0 papers across 0 categories
+**Generated:** 2026-12-05  
+**Corpus:** 262 papers across 3 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,9 +11,12 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
+| 1 | Applications | 203 |
+| 2 | Methods & Architectures | 50 |
+| 3 | Surveys & Taxonomies | 9 |
 
-**Time span:** — (median year —)
-**Dominant aspects:** —
+**Time span:** 2012–2026 (median year 2023)
+**Dominant aspects:** Agentic (243), Non-Agentic (10), Hybrid (9)
 
 ---
 
@@ -21,12 +24,61 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Unknown | 0 | 0 | 0 | — | 0% | 0.0 |
+| Method | 50 | 25 | 11 | +127% | 50% | 2.1 |
+| Application | 203 | 102 | 51 | +100% | 50% | 8.5 |
+| Survey | 9 | 0 | 1 | -100% | 0% | 0.0 |
+
+---
+
+## 🕳️ Research Gaps (Thinnest Cells)
+
+| Cell | Papers |
+|------|--------:|
+| `survey/hybrid` | 9 |
+| `application/non-agentic` | 10 |
+| `method/agentic` | 50 |
+| `application/agentic` | 193 |
 
 ---
 
 
 ## Category Insights
+
+### Applications (`application`)
+
+**Corpus size:** 203 papers
+
+**Recent papers:**
+
+- [2026-11] Generative AI and Large Language Models: From Fundamentals to Intelligent Applications: LLMs, P — https://doi.org/10.5281/zenodo.24363206
+- [2026-11] Artificial Intelligence and Machine Learning: Foundations, Algorithms, and Real-World Applicati — https://doi.org/10.5281/zenodo.24357584
+- [2026-11] Generative AI in Financial Systems and Banking Forensics — https://doi.org/10.1201/9781003658368-6
+
+---
+
+### Methods & Architectures (`method`)
+
+**Corpus size:** 50 papers
+
+**Recent papers:**
+
+- [2026-11] Snoika Foundation: Enterprise Architecture Specification & Benchmark Report (2026) — https://doi.org/10.6084/m9.figshare.35147899
+- [2026-11] A Practitioner Framework for Evaluating Search Engine Optimization (SEO) Service Providers: Cri — https://doi.org/10.5281/zenodo.24492714
+- [2026-10] An Architectural Approach to Level Design — https://doi.org/10.1201/9781003607212
+
+---
+
+### Surveys & Taxonomies (`survey`)
+
+**Corpus size:** 9 papers
+
+**Recent papers:**
+
+- [2025-01] Refining Your Research Topic — https://doi.org/10.4135/9798348839635
+- [2023-03] Hot Topic “My Fandom &gt; Your Fandom” t-shirt — https://doi.org/10.3998/mpub.12315327.cmp.7
+- [2020-08] From your topic to your question — https://doi.org/10.2307/j.ctv1fx4hbw.15
+
+---
 
 
 ## Methodology

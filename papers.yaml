@@ -3,7 +3,7 @@ papers:
   date: 2026-10
   url: https://doi.org/10.1201/9781003607212
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Christopher W. Totten
   abstract: This book explores the principles of level design through the context
@@ -37,7 +37,7 @@ papers:
   date: 2026-03
   url: https://doi.org/10.5281/zenodo.18891082
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Haoyu Liu
   - Dominik Fuchß
@@ -114,7 +114,7 @@ papers:
   date: 2024-05
   url: https://dx.doi.org/10.1162/pajj_a_00708
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Ellen Pearlman
   abstract: 'In 1875, Richard Caton, an electrophysiologist, discovered that the human
@@ -352,7 +352,7 @@ papers:
   date: 2025-03
   url: https://doi.org/10.22214/ijraset.2025.67944
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - SK. B. A. Bhurhani
   abstract: The rapid growth of digital news platforms has led to an overwhelming
@@ -379,7 +379,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.6084/m9.figshare.35147899
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Ler Horkas
   abstract: 'Executive Abstract & Scope Multilingual Knowledge Graphs, Civic Entity
@@ -427,7 +427,7 @@ papers:
   date: 2024-03
   url: https://dx.doi.org/10.1201/9781003332053-7
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Adolfo Benito Narváez Tijerina
   - Gabriela Carmona Ochoa
@@ -606,7 +606,7 @@ papers:
   date: 2026-09
   url: https://open.clemson.edu/ilyes/3
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Emese Ilyés
   abstract: This is an adaptable syllabus for a community-engaged research course
@@ -639,7 +639,7 @@ papers:
   date: 2025-09
   url: https://doi.org/10.1201/9781003519119
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Guy Somberg
   abstract: 'Welcome to the fifth volume of Game Audio Programming: Principles and
@@ -662,7 +662,7 @@ papers:
   date: 2024-03
   url: https://dx.doi.org/10.32388/kjd51g
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Alessandro Amaranto
   abstract: 'Potential competing interests: No potential competing interests to declare.
@@ -689,7 +689,7 @@ papers:
   date: 2025-09
   url: https://doi.org/10.5281/zenodo.17517597
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Pasila, Antti
   abstract: 'Abstract LLM agents often fail in predictable ways: losing focus, drifting
@@ -717,7 +717,7 @@ papers:
   date: 2025-12
   url: https://doi.org/10.5281/zenodo.17907718
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - INFOTECH, digittrix
   abstract: 'In 2025, digital competition in the astrology domain is higher than ever.
@@ -785,7 +785,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.23960/jitet.v14i1.8230
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Romatua Situmorang
   - Dedy Kiswanto
@@ -809,7 +809,7 @@ papers:
   date: 2025-01
   url: https://orca.cardiff.ac.uk/id/eprint/175225/1/IOTProjectWorkBook.pdf
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Charith Perera
   abstract: 'This IoT PROJECT WORKBOOK is primarily compiled to support university
@@ -845,7 +845,7 @@ papers:
   date: 2026-05
   url: https://doi.org/10.5281/zenodo.20109446
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Romilly Arin
   abstract: 'Meta Description: Find out how to use 350-401 Practice Tests, along with
@@ -875,7 +875,7 @@ papers:
     According to Cisco, the 350-401 ENCOR is an assessment based on your knowledge
     around core enterprise network technology. This includes dual-stack architecture,
     virtualization, infrastructure, network assurance, security, and automation. The
-    exam length is 120 minutes and costs $400 USD. It’s available in English and Japanese.
+    exam length is 120 minutes and costs 400 USD. It’s available in English and Japanese.
     To me, it was more than just a test, it was an opportunity to show that I had
     a solid understanding of true enterprise networking concepts, not merely definitions.
     So, why do keyboard cowboys search for 350-401 Dumps? It usually boils down to
@@ -954,9 +954,9 @@ papers:
     it demonstrates that you have committed to studying the professional level enterprise
     networking and not just to basic networking support. Current job market conditions
     have supported the value of 350-401 skills in the United States. According to
-    the Bureau of Labor Statistics, there was an average annual wage of $96,800 a
-    year for network and computer systems administrators and an average annual wage
-    of $130,390 per year for computer network architects from May 2024. Just because
+    the Bureau of Labor Statistics, there was an average annual wage of 96,800 a year
+    for network and computer systems administrators and an average annual wage of
+    $130,390 per year for computer network architects from May 2024. Just because
     you have 350-401 Certification, doesn''t mean you will make money - when it comes
     to making money (and chances are you will), having experience, where you live,
     the type of work you do, and how much skill you actually have using the tools
@@ -976,7 +976,7 @@ papers:
   date: 2026-03
   url: https://doi.org/10.5281/zenodo.19088304
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - David Mosquera
   - Marcela Ruiz
@@ -1019,7 +1019,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.18127/j20700784-202609-04
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - E.A. Kobets
   abstract: 'The problem statement. To determine the role and place of the «flexible
@@ -1114,7 +1114,7 @@ papers:
   date: 2026-07
   url: https://doi.org/10.5281/zenodo.21716443
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Deven Yadav
   abstract: 'This Zenodo record is a permanently preserved version of a PREreview.
@@ -1194,7 +1194,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.5281/zenodo.18498884
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Miguel Ángel González Arias
   abstract: 'I created this free course consisting of 10 lectures to introduce you
@@ -1296,7 +1296,7 @@ papers:
   date: 2026-05
   url: https://doi.org/10.58532/nbennur3156c8
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Pranshu Gupta
   abstract: Modern software engineering has shifted away from its old rigid structures
@@ -1325,7 +1325,7 @@ papers:
   date: 2026-06
   url: https://beneficium.pro/index.php/beneficium/article/view/679
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - В.А. Трифонов
   abstract: 'Dear readers, researchers, authors of articles! This year''s third issue
@@ -1374,7 +1374,7 @@ papers:
   date: 2026-10
   url: https://doi.org/10.3897/jucs.220760
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Christian Gütl
   abstract: 'Dear Readers, I am very pleased to announce today the eleventh J.UCS
@@ -1436,7 +1436,7 @@ papers:
   date: 2024-03
   url: https://doi.org/10.1515/9781938549939-001
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Munir M. Hamad
   abstract: This book is the most comprehensive book you will find on AutoCAD 2014
@@ -1474,7 +1474,7 @@ papers:
   date: 2026-04
   url: https://doi.org/10.5281/zenodo.19642524
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Kah Mun Chan
   - Mohamed Reezan Mohd Fadzil
@@ -1557,7 +1557,7 @@ papers:
   date: 2025-02
   url: https://doi.org/10.70593/978-81-982935-1-0
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Dina Darwish
   abstract: 'Virtual Reality, sometimes known as VR, is a technology that helps you
@@ -1823,7 +1823,7 @@ papers:
   date: 2024-05
   url: https://doi.org/10.1177/23998083241246665
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Clémentine Cottineau
   abstract: 'To reflect on the future of Environment and Planning B (EPB), I had to
@@ -1867,7 +1867,7 @@ papers:
   date: 2026-03
   url: https://doi.org/10.6084/m9.figshare.31724353
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Alberto del Rio
   - Javier Serrano
@@ -1936,7 +1936,7 @@ papers:
   date: 2026-04
   url: https://doi.org/10.5281/zenodo.19754700
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - James Anderson
   abstract: 'The Reason I Took the AZ-120 Exam Currently, in my profession, I''m a
@@ -2066,7 +2066,7 @@ papers:
   date: 2024-07
   url: https://doi.org/10.1002/qub2.65
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Minsheng Hao
   - Lei Wei
@@ -2401,7 +2401,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.24492714
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Vansh Rathore
   abstract: 'Small and mid-sized businesses in the Delhi NCR region, including Noida,
@@ -2492,7 +2492,7 @@ papers:
   date: 2026-05
   url: https://doi.org/10.5281/zenodo.20083267
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Amara
   abstract: 'My background and why I took SAP-C02 I work in IT as a cloud and systems
@@ -2620,7 +2620,7 @@ papers:
   date: 2026-03
   url: https://doi.org/10.5281/zenodo.19006499
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Marinela Mertiri
   abstract: 'Overview Field Value Dataset Name Media Consumption Traffic for Edge-Cloud
@@ -2693,7 +2693,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.5281/zenodo.18149191
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Widely Explore
   abstract: 'In fact, getting the CompTIA Security+ Certification is a big step for
@@ -2826,7 +2826,7 @@ papers:
   date: 2025-07
   url: https://doi.org/10.61846/cuji-ssh.2025.2.04
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Vasile Dorin Jurcau
   - Bogdan Traian Milon
@@ -3077,7 +3077,7 @@ papers:
   date: 2023-12
   url: https://doi.org/10.32703/2415-7422-2023-13-2-240-242
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Oleh Pylypchuk
   - Oleh Strelko
@@ -3181,7 +3181,7 @@ papers:
   date: 2026-04
   url: https://doi.org/10.5281/zenodo.19805825
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Ibrahim Anwar
   abstract: 'Advanced Analytics & Measurement. A practitioner reference for SEO leads,
@@ -3266,7 +3266,7 @@ papers:
   date: 2025-10
   url: https://doi.org/10.5406/15351882.138.550.18
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors: []
   abstract: 'Erin Kathleen Bahl is Associate Professor of Applied and Professional
     Writing at Kennesaw State University in Atlanta, Georgia, as well as the KSU English
@@ -3379,7 +3379,7 @@ papers:
   date: 2026-03
   url: https://doi.org/10.3389/fdgth.2026.1756620
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Jean‐Christophe Bélisle‐Pipon
   abstract: 'In 2023, my colleague and I published a theoretical framework in Frontiers
@@ -3629,7 +3629,7 @@ papers:
   date: 2024-02
   url: https://dx.doi.org/10.1111/aman.13949
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Hasini Haputhanthri
   - Gill Juleff
@@ -3884,7 +3884,7 @@ papers:
   date: 2025-01
   url: https://doi.org/10.70593/978-81-984306-5-6_8
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Ravi Kumar Vankayalapati
   abstract: 'Security and compliance are critical considerations in hybrid cloud models,
@@ -4135,7 +4135,7 @@ papers:
   date: 2026-10
   url: https://doi.org/10.63544/jbii.v5i10.263
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Riffat Abbas Rizvi
   - Muhammad Irfan Syed
@@ -4265,7 +4265,7 @@ papers:
   date: 2024-08
   url: https://dx.doi.org/10.1097/ju9.0000000000000205
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Omer A. Raheem
   - John W. Davis
@@ -4428,7 +4428,7 @@ papers:
   date: 2024-07
   url: https://dx.doi.org/10.1093/mictod/qaae057
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Bob Price
   - Bev Maleeff
@@ -4685,7 +4685,7 @@ papers:
   date: 2026-09
   url: https://doi.org/10.1093/g3journal/jkag246
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Abigail Leavitt LaBella
   - Jessie MacAlpine
@@ -4929,7 +4929,7 @@ papers:
   date: 2024-04
   url: https://doi.org/10.5406/19346018.76.1.05
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Craig Erpelding
   - Jack Beck
@@ -5186,7 +5186,7 @@ papers:
   date: 2023-12
   url: https://dx.doi.org/10.1111/mec.17239
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Loren H. Rieseberg
   - Emily J. Warschefsky
@@ -5490,7 +5490,7 @@ papers:
   date: 2024-07
   url: https://doi.org/10.2106/jbjs.24.00644
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Ting Cong
   - Dan Caraí Maia Viola
@@ -5757,7 +5757,7 @@ papers:
   date: 2024-03
   url: https://dx.doi.org/10.1111/rsr.17070
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Kevin Schilbrack
   abstract: 'What will the academic study of religions look like in the future? My
@@ -6019,7 +6019,7 @@ papers:
   date: 2025-11
   url: https://doi.org/10.1093/ejil/chag001
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Sarah M. H. Nouwen
   abstract: 'The transition from 31 December 2025 to 1 January 2026 entails four big
@@ -6265,7 +6265,7 @@ papers:
   date: 2026-03
   url: https://doi.org/10.21125/inted.2026.0010
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Maria Carmen Sanfeliu-Alonso
   abstract: 'Much has been written and debated—and undoubtedly will continue to be—regarding
@@ -6316,7 +6316,7 @@ papers:
   date: 2024-12
   url: https://doi.org/10.1007/978-3-031-75434-0_1
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Ina Schieferdecker
   abstract: ''
@@ -6326,7 +6326,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.1109/memc.2026.11570873
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors: []
   abstract: In Electromagnetic Compatibility and Signal Integrity applications, accurate
     characterization of high-speed interconnects is crucial for ensuring reliable
@@ -6345,7 +6345,7 @@ papers:
   date: 2026-03
   url: https://doi.org/10.1002/9781394374175.ch05
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - JACOB MILLER
   - JEREMY MUMFORD
@@ -6372,7 +6372,7 @@ papers:
   date: 2025-01
   url: https://arxiv.org/abs/2412.19784
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Oudom Hean
   - Utsha Saha
@@ -6399,7 +6399,7 @@ papers:
   date: 2025-01
   url: https://doi.org/10.2139/ssrn.5630890
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Meghan Murray
   abstract: ''
@@ -6408,7 +6408,7 @@ papers:
   date: 2025-05
   url: https://doi.org/10.63686/978-81-987694-8-0
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Praveen Shah
   - Ashish Bhatt
@@ -6443,7 +6443,7 @@ papers:
   date: 2025-09
   url: https://doi.org/10.1097/01.eem.0000000000000093
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Rachel Winger
   abstract: 'Artificial intelligence isn''t new to health care. Its roots trace back
@@ -6605,7 +6605,7 @@ papers:
   date: 2026-08
   url: https://doi.org/10.1016/j.chpulm.2026.100296
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Dylan T. Casey
   - David A. Kaminsky
@@ -6630,7 +6630,7 @@ papers:
   date: 2025-01
   url: https://ir.uitm.edu.my/id/eprint/145616/1/145616.pdf
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Julia Johari
   - Mohd Badrul Amin Abdul Ghani
@@ -6667,7 +6667,7 @@ papers:
   date: 2026-09
   url: https://doi.org/10.5281/zenodo.22759838
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Ravi Vats
   abstract: 'RAG applications come in many shapes. Some start as simple keyword searches
@@ -6748,7 +6748,7 @@ papers:
   date: 2025-07
   url: https://ojs.lib.umassd.edu/umlr/article/view/UMassLawReviewV20_I2_Gregory_page217
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Ashley Gregory
   abstract: 'This note examines the concept of obviousness-type double patenting in
@@ -6775,7 +6775,7 @@ papers:
   date: 2026-02
   url: https://osf.io/uv5fk
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Yoesoep Edhie Rachmad, Ph.D, DBA
   abstract: 'In Unlocking Your Mind: The Power of Intellectual Intelligence, Prof.
@@ -6901,7 +6901,7 @@ papers:
   date: 2026-03
   url: https://doi.org/10.5281/zenodo.19352231
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Swiza joy
   abstract: 'In today''s fast-paced digital world, multi-service platforms are revolutionizing
@@ -7032,7 +7032,7 @@ papers:
   date: 2024-01
   url: https://dx.doi.org/10.4324/9781003381617
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - David Mattson
   abstract: 'This book focuses on topics that business managers and project teams
@@ -7061,7 +7061,7 @@ papers:
   date: 2024-01
   url: https://dx.doi.org/10.3233/faia231233
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Hao Wang
   abstract: Recommender systems are versatile. Algorithms such as collaborative filtering,
@@ -7077,7 +7077,7 @@ papers:
   date: 2026-08
   url: https://doi.org/10.1109/icisc69558.2026.11681703
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Karthikeyan S
   - Suchismita Roy
@@ -7106,7 +7106,7 @@ papers:
   date: 2026-06
   url: https://doi.org/10.52843/cassyni.zpr18f
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Ella M. Atkins
   - Michael S. Francis
@@ -7128,7 +7128,7 @@ papers:
   date: 2025-01
   url: https://arxiv.org/abs/2509.01035
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Nikta Gohari Sadr
   - Sahar Heidariasl
@@ -7157,7 +7157,7 @@ papers:
   date: 2026-05
   url: https://doi.org/10.1007/978-3-032-18322-4_1
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Abhishek Saxena
   abstract: ''
@@ -7166,7 +7166,7 @@ papers:
   date: 2024-12
   url: https://doi.org/10.1145/3727336.3727338
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors: []
   abstract: The ACA conference series is devoted to promoting all kinds of computer
     algebra applications, and encouraging the interaction of developers of computer
@@ -7181,7 +7181,7 @@ papers:
   date: 2024-07
   url: https://doi.org/10.5772/intechopen.1003390
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Mahboub Baccouch
   abstract: This book comprehensively explores numerical methods and their applications
@@ -7209,7 +7209,7 @@ papers:
   date: 2025-07
   url: https://doi.org/10.70593/978-93-7185-191-6
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Mohanraju Muppala
   abstract: 'SQL remains at the core of modern data management, powering mission-critical
@@ -7232,7 +7232,7 @@ papers:
   date: 2025-01
   url: https://doi.org/10.1093/femsyr/foaf060
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Ewelina Celińska
   abstract: '“<<In the beginning, there was only (genetics of) >> … yeast” says a
@@ -7477,7 +7477,7 @@ papers:
   date: 2024-02
   url: https://doi.org/10.18260/1-2--37294
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Thomas Moon
   - Minh N. Do
@@ -7508,7 +7508,7 @@ papers:
   date: 2024-12
   url: https://doi.org/10.58532/aiav4b46
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Nitish Pathak
   - Neelam Sharma
@@ -7560,7 +7560,7 @@ papers:
   date: 2024-02
   url: https://doi.org/10.18260/1-2--43940
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Uri Feldman
   - George D. Ricco
@@ -7622,7 +7622,7 @@ papers:
   date: 2025-10
   url: https://doi.org/10.3389/frobt.2025.1699371
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Ker-Jiun Wang
   - Ramana Kumar Vinjamuri
@@ -7738,7 +7738,7 @@ papers:
   date: 2026-05
   url: https://doi.org/10.5281/zenodo.20384074
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Joshua Dungan
   abstract: Auditable Discovery for Science & Humanities. Pathmap decentralizes bioinformatics
@@ -7791,7 +7791,7 @@ papers:
   date: 2024-02
   url: https://doi.org/10.23919/indiacom61295.2024.10498934
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Arti Badhoutiya
   - Zainb Jaffer
@@ -7823,7 +7823,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.24363206
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - M.Baby Nirmala
   - M.K. Nisha
@@ -7853,7 +7853,7 @@ papers:
   date: 2024-09
   url: https://doi.org/10.9790/487x-2609092433
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Cleber Rogério Dalalana
   - Joaquim Maria Ferreira Antunes Neto
@@ -7891,7 +7891,7 @@ papers:
   date: 2025-12
   url: https://doi.org/10.1201/9781003543305
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Salah E. O. Mahgoub
   abstract: 'After the phenomenal global response to the first edition—which became
@@ -7916,7 +7916,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.015
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -7938,7 +7938,7 @@ papers:
   date: 2025-01
   url: https://doi.org/10.1130/abs/2025am-11161
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Jennifer L. Piatek
   abstract: 'A skill that is sometimes overlooked in geoscience curricula is coding.
@@ -7976,7 +7976,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.014
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -7998,7 +7998,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.63345/wp-978-93-7559-963-0
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Vandana Chaturvedi
   - Raviteja Narra
@@ -8048,7 +8048,7 @@ papers:
   date: 2025-07
   url: https://doi.org/10.1007/978-3-031-97359-8_8
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Md. Zia Uddin
   abstract: ''
@@ -8057,7 +8057,7 @@ papers:
   date: 2024-02
   url: https://doi.org/10.1201/9781003129769
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Chee‐Wooi Ten
   - Yunhe Hou
@@ -8097,7 +8097,7 @@ papers:
   date: 2025-12
   url: https://doi.org/10.5281/zenodo.17863521
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Sapna Yadav
   - Akash Shah
@@ -8143,7 +8143,7 @@ papers:
   date: 2024-05
   url: https://doi.org/10.3389/fnins.2024.1426471
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Letizia Alvino
   - Luigi Pavone
@@ -8474,7 +8474,7 @@ papers:
   date: 2026-09
   url: https://doi.org/10.52843/cassyni.6ss304
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - George Papagiannakis
   - Steven De Keninck
@@ -8552,7 +8552,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.24357584
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Divvela Srinivasa Rao
   - N. Ravia Shabnam Parveen
@@ -8597,7 +8597,7 @@ papers:
   date: 2025-07
   url: https://doi.org/10.32744/pse.2025.3.10
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Elena Vitalievna Soboleva
   - Tatyana N. Suvorova
@@ -8638,7 +8638,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.1201/9781003658368-6
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Amit Kumar Tyagi
   - Shrikant Tiwari
@@ -8670,7 +8670,7 @@ papers:
   date: 2026-04
   url: https://doi.org/10.56726/irjmets83257
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors: []
   abstract: The Smart Interview Trainer is a new, easy-to-use web platform powered
     by artificial intelligence to help Bachelor's and Master's of Computer Applications
@@ -8699,7 +8699,7 @@ papers:
   date: 2025-02
   url: https://repositorio.pucsp.br/jspui/handle/handle/44080
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Fabio Augusto Chilo
   abstract: This work addresses the applicability or not of the incident of disregard
@@ -8733,7 +8733,7 @@ papers:
   date: 2026-09
   url: https://doi.org/10.21786/bbrc/19.3.11
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - CR Mohan
   abstract: Artificial Intelligence AI, is a Database with Complex Math. Health Care
@@ -8768,7 +8768,7 @@ papers:
   date: 2026-05
   url: https://doi.org/10.5281/zenodo.20432214
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - MA Jose Velazquez
   abstract: We have all experienced the frustration of trying to find a specific piece
@@ -8832,7 +8832,7 @@ papers:
   date: 2024-02
   url: https://doi.org/10.1002/hsr2.1878
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Mahdieh Montazeri
   - Zahra Galavi
@@ -8966,7 +8966,7 @@ papers:
   date: 2024-01
   url: https://dx.doi.org/10.56294/dm2024385
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Gissela Yajaira Hinojosa Barreto
   - Nathaly Beatriz Chávez García
@@ -8995,7 +8995,7 @@ papers:
   date: 2026-07
   url: https://doi.org/10.5281/zenodo.21277332
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Mrs.M. Priya
   - M Manoj Kumar Purushothaman M
@@ -9044,7 +9044,7 @@ papers:
   date: 2024-04
   url: https://doi.org/10.3389/fbioe.2024.1387969
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Jing Ping Liao
   - Miaomiao Yuan
@@ -9153,7 +9153,7 @@ papers:
   date: 2026-07
   url: https://doi.org/10.5281/zenodo.21096107
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - R I.E
   abstract: '[Access & License Clarification]This research work is not currently under
@@ -9205,7 +9205,7 @@ papers:
   date: 2025-11
   url: https://doi.org/10.5281/zenodo.17551725
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - V SURYANARAYANA REDDY
   - G SRINIVASULU REDDY
@@ -9239,7 +9239,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.24384799
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Kavita Jadhav
   abstract: Choose your move. Master the game of AI quality assurance. Explore the
@@ -9266,7 +9266,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.24125504
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Sudhakar Geruganti
   abstract: 'This title integrates the major themes of the presentation, covering
@@ -9394,7 +9394,7 @@ papers:
   date: 2026-09
   url: https://doi.org/10.5281/zenodo.23058224
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - M. Vasuki
   - Ashok  Kumar Mishra
@@ -9508,7 +9508,7 @@ papers:
   date: 2025-11
   url: https://doi.org/10.5281/zenodo.17520570
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Indo-continental Academic Publishers
   abstract: Data Communication and Networking have become the bedrock of modern digital
@@ -9558,7 +9558,7 @@ papers:
   date: 2026-07
   url: https://doi.org/10.66284/brx-7dyn77konpmg
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Jeff Downing
   abstract: We recommend starting with Bricks, especially if you are tackling a topic
@@ -9585,7 +9585,7 @@ papers:
   date: 2024-01
   url: https://doi.org/10.3389/fneur.2024.1314477
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Roongroj Bhidayasiri
   abstract: 'When I commenced my medical training, I could never have imagined the
@@ -9792,7 +9792,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.5281/zenodo.18595450
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - GCS PUBLISHERS
   abstract: Welcome to the dynamic world of Digital System Design. In an era where
@@ -9846,7 +9846,7 @@ papers:
   date: 2026-03
   url: https://doi.org/10.5281/zenodo.18870719
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Muhammad Usman Malik
   abstract: '**Suggested Zenodo Description:** **Title:** I am closer to you than
@@ -9899,7 +9899,7 @@ papers:
   date: 2025-02
   url: https://doi.org/10.5772/intechopen.1006779
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Ming Yuan
   abstract: Vibration Engineering - Analysis, Control, and Utilization is an essential
@@ -9921,7 +9921,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -9942,7 +9942,7 @@ papers:
   date: 2026-05
   url: https://doi.org/10.1201/9781003726692-9
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Paul Zenker
   abstract: 'N ow that we have discussed how to secure GenAI applications, it is time
@@ -9967,7 +9967,7 @@ papers:
   date: 2024-06
   url: https://doi.org/10.5006/ampp_sp21466-2024
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - AMPP
   abstract: 'This standard aims to provide a framework for users and their respective
@@ -10000,8 +10000,8 @@ papers:
     four of the nine key ecological processes and systems that regulate the stability
     and resilience of the Earth’s ecosystem have already been exceeded. 3 The corresponding
     economic impacts of these current trends are predicted to be severe, with global
-    price volatilities and supply chain interruptions leading to as much as U.S. $4.5
-    trillion in lost global economic growth by 2030, or U.S. $25 trillion by 2050.
+    price volatilities and supply chain interruptions leading to as much as U.S. 4.5
+    trillion in lost global economic growth by 2030, or U.S. 25 trillion by 2050.
     4 Material exploration, refining from the ore to produce the end product is energy
     intensive with adverse effects on the environment similar to that of safe disposal
     at the end of its life cycle. Material and corrosion professionals shall consider
@@ -10220,7 +10220,7 @@ papers:
   date: 2024-01
   url: https://doi.org/10.1016/b978-0-443-22219-1.00021-0
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Martin Reddy
   abstract: ''
@@ -10229,7 +10229,7 @@ papers:
   date: 2024-12
   url: https://doi.org/10.1515/9781501520426
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Greg Kihlström
   abstract: 'This book is a comprehensive guide to aligning your marketing strategies
@@ -10251,7 +10251,7 @@ papers:
   date: 2024-01
   url: https://doi.org/10.4135/9781036233587
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Helen Gavin
   abstract: 'Criminological and Forensic Psychology is a brand-new theoretically rigorous,
@@ -10272,7 +10272,7 @@ papers:
   date: 2025-06
   url: https://doi.org/10.21125/edulearn.2025.1234
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Raquel Martín-Venegas
   - Carme Pelegrí
@@ -10323,7 +10323,7 @@ papers:
   date: 2024-10
   url: https://doi.org/10.1201/9781032630694
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Faridon Amdjadi
   - Dharminder Singh
@@ -10357,7 +10357,7 @@ papers:
   date: 2024-09
   url: https://doi.org/10.46690/compes.2024.03.03
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Yusheng Zhai
   - Jing Lu
@@ -10465,7 +10465,7 @@ papers:
   date: 2026-03
   url: https://doi.org/10.1201/9781003774679-75
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Jyoti Wadmare
   - Gayatri P Solanki
@@ -10486,7 +10486,7 @@ papers:
   date: 2025-01
   url: https://doi.org/10.1002/9781394277179
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Tanya Janca
   abstract: 'Unlock the power of secure coding with this straightforward and approachable
@@ -10519,7 +10519,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.012
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10540,7 +10540,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.018
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10561,7 +10561,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.027
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10582,7 +10582,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.024
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10603,7 +10603,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.023
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10624,7 +10624,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.003
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10645,7 +10645,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.016
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10666,7 +10666,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.028
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10687,7 +10687,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.009
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10708,7 +10708,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.022
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10729,7 +10729,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.010
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10750,7 +10750,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.019
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10771,7 +10771,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.013
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10792,7 +10792,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.025
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10813,7 +10813,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.002
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10835,7 +10835,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.005
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10856,7 +10856,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.026
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10877,7 +10877,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.008
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10898,7 +10898,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.020
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10919,7 +10919,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.006
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10941,7 +10941,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.004
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10962,7 +10962,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.017
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -10983,7 +10983,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.011
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -11004,7 +11004,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1017/9781009579551.021
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Osvaldo Simeone
   abstract: Discover the foundations of classical and quantum information theory in
@@ -11025,7 +11025,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.5281/zenodo.18253757
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Konstantinos A. Pyrgakis
   - Antonis C. Kokossis
@@ -11056,7 +11056,7 @@ papers:
   date: 2025-02
   url: https://doi.org/10.1007/978-3-031-73734-3_3
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - David A. Wollert
   abstract: What You Will Learn in This Chapter With the unraveling of the mechanism
@@ -11079,7 +11079,7 @@ papers:
   date: 2024-11
   url: https://dx.doi.org/10.1111/psj.12574
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Geoboo Song
   - Gwen Arnold
@@ -11314,7 +11314,7 @@ papers:
   date: 2025-10
   url: https://doi.org/10.3384/9789181181852
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Filip Ekström Kelvinius
   abstract: 'The development of artificial intelligence, and in particular machine
@@ -11432,7 +11432,7 @@ papers:
   date: 2023-12
   url: https://doi.org/10.63605/ln.v1i3.30
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Maya Syahrani Adisti Bana
   - Zahra Syifarani
@@ -11470,7 +11470,7 @@ papers:
   date: 2025-03
   url: https://doi.org/10.54099/ijmba.v4i1.1299
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Martino Wibowo
   - Faizul Mubarok
@@ -11502,7 +11502,7 @@ papers:
   date: 2026-10
   url: https://doi.org/10.54337/aau860829491
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Martin Pekár Christensen
   abstract: Data lakes have in recent years significantly proliferated due to the
@@ -11616,7 +11616,7 @@ papers:
   date: 2024-01
   url: https://doi.org/10.1177/23792981231222071
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Gordon Bruce Schmidt
   - Kerri Anne Crowne
@@ -11643,7 +11643,7 @@ papers:
   date: 2026-03
   url: https://doi.org/10.1515/nanoph
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors: []
   abstract: 'Nanophotonics is now published by Wiley . You may be interested in submitting
     your work to some of our other journals. We offer a range of publications covering
@@ -11668,7 +11668,7 @@ papers:
   date: 2025-01
   url: https://ir.uitm.edu.my/id/eprint/117203/
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Ismail, Norhidayah
   - Azis, Saflina
@@ -11696,7 +11696,7 @@ papers:
   date: 2026-04
   url: https://doi.org/10.5281/zenodo.19878995
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Vinayak Vijay Palmur,Prof. Nagesh Anand Goden,Ms. Pratiksha Chandrashekhar Parkarwar,Mr.
     Nehal Mane
@@ -11769,7 +11769,7 @@ papers:
   date: 2024-06
   url: https://www.pyrrhicpress.org/articles/1899340_professionals-in-business-journal-q2-2024-issue-5
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Nicholas Pirro
   abstract: 'This edition delves into crucial topics and innovative strategies that
@@ -11806,7 +11806,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.58915/bk2025.035
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Mohd Arif Anuar Mohd Salleh
   - Dewi Suriyani Che Halin
@@ -11828,7 +11828,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.1002/9781394442218
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Mike Cable
   abstract: 'Calibration: A Technician''s Guide provides a comprehensive overview
@@ -11850,7 +11850,7 @@ papers:
   date: 2024-01
   url: https://doi.org/10.1109/icetsis61505.2024.10459626
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Mudasir Ali Rind
   - Mohammad Ali Al Qudah
@@ -11884,7 +11884,7 @@ papers:
   date: 2026-06
   url: https://doi.org/10.5281/zenodo.20808525
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - M. P.
   abstract: The Complete Beginner's Guide to Drone Building An Easy Guide for Students,
@@ -11920,7 +11920,7 @@ papers:
   date: 2026-06
   url: https://figshare.com/articles/book/_b_The_Complete_Beginner_s_Guide_to_Drone_Building_b_i_An_Easy_Guide_for_Students_Hobbyists_and_Innovators_i_/32769030
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Mokshith Sharma T P
   abstract: The Complete Beginner's Guide to Drone BuildingAn Easy Guide for Students,
@@ -11955,7 +11955,7 @@ papers:
   date: 2025-07
   url: https://doi.org/10.70593/978-93-7185-122-0
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Parijata Majumdar
   - Jayanta Das
@@ -11991,7 +11991,7 @@ papers:
   date: 2025-11
   url: https://doi.org/10.5281/zenodo.17622062
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Alireza Ganjovi
   abstract: 'HVDC vs HVAC: Which Power Transmission System Is the Future? | Expert
@@ -12015,7 +12015,7 @@ papers:
   date: 2025-06
   url: https://doi.org/10.63686/978-81-987694-2-8
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Khushboo Singhal
   - Sameer Dev Sharma
@@ -12051,7 +12051,7 @@ papers:
   date: 2025-03
   url: https://doi.org/10.1007/978-3-031-82810-2_5
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Sunil Kumar Gupta
   - Monit Kapoor
@@ -12062,7 +12062,7 @@ papers:
   date: 2025-08
   url: https://doi.org/10.70593/978-93-7185-406-1
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Kshirod Sarmah
   - Sisir Kumar Rajbongshi
@@ -12108,7 +12108,7 @@ papers:
   date: 2025-06
   url: https://doi.org/10.5281/zenodo.19168386
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Qiusheng Wu
   abstract: 'Introduction to GIS Programming with Python offers a comprehensive, hands-on
@@ -12166,7 +12166,7 @@ papers:
   date: 2024-01
   url: https://dx.doi.org/10.53555/kuey.v30i1.5874
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Ashraf Hani Salah
   - Ali A. Salah
@@ -12196,7 +12196,7 @@ papers:
   date: 2024-09
   url: https://doi.org/10.5772/intechopen.1004676
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Mohammed Muzibur Rahman
   abstract: Recent Progress and Development in Nanostructures is a comprehensive exploration
@@ -12226,7 +12226,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.1016/s0091-6749(25)02204-3
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors: []
   abstract: ''
   venue: Journal of Allergy and Clinical Immunology
@@ -12234,7 +12234,7 @@ papers:
   date: 2025-03
   url: https://arxiv.org/abs/2408.02446
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Yaning Zhao
   - Christian Deppe
@@ -12244,7 +12244,7 @@ papers:
   date: 2025-11
   url: https://doi.org/10.1109/mmm.2025.3606170
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Chong Li
   - Patrick Roblin
@@ -12289,7 +12289,7 @@ papers:
   date: 2025-12
   url: https://doi.org/10.1201/9781003616511
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Qasem S. Abu Al-Haija
   - Yassine Maleh
@@ -12323,7 +12323,7 @@ papers:
   date: 2024-08
   url: https://doi.org/10.1016/j.cell.2024.07.046
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors: []
   abstract: ''
   venue: Cell
@@ -12331,7 +12331,7 @@ papers:
   date: 2025-06
   url: https://doi.org/10.1201/9781003585527
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Naresh Singh
   - Ram B. Ramachandran
@@ -12357,7 +12357,7 @@ papers:
   date: 2024-10
   url: https://doi.org/10.29327/5433700
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - José Luz Silveira
   - Celso Eduardo Tuna
@@ -12387,7 +12387,7 @@ papers:
   date: 2025-11
   url: https://doi.org/10.5281/zenodo.17707806
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - THEJASREE (TEZ) DEVARAPALLI
   - DIVYA D S
@@ -12425,7 +12425,7 @@ papers:
   date: 2025-01
   url: https://portal.igpublish.com/iglibrary/search/PACKT0007955.html
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Michael D. Smith
   abstract: Mastering Docker on Windows provides an in-depth exploration of Docker
@@ -12456,7 +12456,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.24395322
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Roy PK
   abstract: 'Introduction Choosing an engineering school is as much about learning
@@ -12522,7 +12522,7 @@ papers:
   date: 2025-04
   url: https://doi.org/10.5152/erp.2025.25002
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Murat Faik Erdoğan
   abstract: 'Dear Reader, It is with great pleasure that we present the April 2025
@@ -12553,7 +12553,7 @@ papers:
   date: 2026-09
   url: https://doi.org/10.3389/fnut.2026.1924608
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Alysha L. Deslippe
   - Floris C. Wardenaar
@@ -12726,7 +12726,7 @@ papers:
   date: 2023-12
   url: https://ijisae.org/index.php/IJISAE/article/view/4161
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - B. Bhaskar
   - Sharanya S.
@@ -12759,7 +12759,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.5281/zenodo.18798571
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - DECCAN INTERNATIONAL ACADEMIC PUBLISHERS
   abstract: Thermodynamics, the branch of physics concerned with the study of energy,
@@ -12812,7 +12812,7 @@ papers:
   date: 2024-01
   url: https://doi.org/10.54929/monograph-06-2024-03-01
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Douglas Vianna Bahiense
   - Lara Brunelle Almeida Freitas
@@ -12843,7 +12843,7 @@ papers:
   date: 2024-09
   url: https://doi.org/10.4271/9781468607697
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Young J. Chiang
   abstract: 'Explore Product Design and Testing for Automotive Engineering: Volume
@@ -12877,7 +12877,7 @@ papers:
   date: 2024-05
   url: https://doi.org/10.1097/01.npr.0000000000000186
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Carolina D. Tennyson
   - Rémi M. Hueckel
@@ -12968,7 +12968,7 @@ papers:
   date: 2025-06
   url: https://doi.org/10.1002/cae.70056
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Antonio Concha
   - Suresh Kumar Gadi
@@ -12998,7 +12998,7 @@ papers:
   date: 2024-05
   url: https://doi.org/10.1088/1742-6596/2755/1/011001
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors: []
   abstract: 'ABOUT ICMSOA2023 Organized by Yaseen Academy, 2023 The 5th International
     Conference on Modeling, Simulation, Optimization and Algorithm (ICMSOA 2023) was
@@ -13033,7 +13033,7 @@ papers:
   date: 2026-07
   url: https://doi.org/10.5281/zenodo.21611442
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Kazi Asif
   - Kazi Andelib Mamun
@@ -13063,7 +13063,7 @@ papers:
   date: 2025-05
   url: https://doi.org/10.63686/978-81-987694-0-4
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Dimple Chaudhary
   - Harshit Gupta
@@ -13099,7 +13099,7 @@ papers:
   date: 2024-02
   url: https://doi.org/10.18260/1-2--43974
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Erwin Karincic
   - Erdem Topsakal
@@ -13143,7 +13143,7 @@ papers:
   date: 2025-01
   url: https://doi.org/10.1021/acsomega.4c09272
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Xiezheng Yu
   - Yinghua Ye
@@ -13182,7 +13182,7 @@ papers:
   date: 2026-06
   url: https://doi.org/10.35379/cusosbil.1688968
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Volkan Dayan
   abstract: This study examines the existing scientific foundations on the connection
@@ -13220,7 +13220,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.5281/zenodo.18335921
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Zohaib Arshid
   - Daniele Bifolco
@@ -13303,7 +13303,7 @@ papers:
   date: 2025-11
   url: https://doi.org/10.60593/ur.d.30479870
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Fenway Powers
   - Libby Braun
@@ -13408,7 +13408,7 @@ papers:
   date: 2024-07
   url: https://doi.org/10.5772/intechopen.1003392
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Naoto Ohmura
   abstract: 'Vortex dynamics plays a crucial role in various natural and industrial
@@ -13443,7 +13443,7 @@ papers:
   date: 2025-07
   url: https://doi.org/10.63920/tjths.43002
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Nitya Nand Dwivedi
   abstract: Now days so many organizations are focusing that how to improve http and
@@ -13471,7 +13471,7 @@ papers:
   date: 2024-02
   url: https://doi.org/10.1053/j.gastro.2024.01.038
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Mohammad Bilal
   - Joshua M. Steinberg
@@ -13483,7 +13483,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.1093/hsw/hlaf057
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Patricia Welch Saleeby
   - Lisa de Saxe Zerden
@@ -13695,7 +13695,7 @@ papers:
   date: 2026-10
   url: https://doi.org/10.5281/zenodo.23729693
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Rashmi Laddha
   - Rajesh Patnaik
@@ -13732,7 +13732,7 @@ papers:
   date: 2026-03
   url: https://doi.org/10.5281/zenodo.18826692
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Shakespeare Shakespeare
   abstract: 'An Overview of Me: I have been primarily an IT professional for the past
@@ -13854,7 +13854,7 @@ papers:
   date: 2024-03
   url: https://doi.org/10.30534/ijns/2024/031322024
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors: []
   abstract: The introduction of fifth-generation (5G) wireless systems marks an important
     milestone in the development of wireless communications. This development has
@@ -13891,7 +13891,7 @@ papers:
   date: 2024-02
   url: https://doi.org/10.1089/aipo.2024.29005.cfp
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Bethany J. Hills
   abstract: 'AI in Precision OncologyVol. 1, No. 1 Call for PapersFree AccessCall
@@ -13954,7 +13954,7 @@ papers:
   date: 2024-04
   url: https://dx.doi.org/10.26906/sunz.2024.2.078
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Dmytro Diachenko
   - Valeriya Kaida
@@ -14002,7 +14002,7 @@ papers:
   date: 2024-06
   url: https://doi.org/10.5772/intechopen.1001703
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Ziyad Samir Haidar
   abstract: 'Bone is a dynamic, living tissue that forms, grows, remodels, and repairs
@@ -14038,7 +14038,7 @@ papers:
   date: 2026-10
   url: https://doi.org/10.5281/zenodo.23532170
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - pd
   abstract: Data now drives decisions in banks, hospitals, farms, and government offices
@@ -14078,7 +14078,7 @@ papers:
   date: 2026-04
   url: https://doi.org/10.5281/zenodo.19364879
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Yoann Corre
   - Aymen Jaziri
@@ -14127,7 +14127,7 @@ papers:
   date: 2024-01
   url: https://doi.org/10.1093/ehjacc/zuad137
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Pascal Vranckx
   - David A. Morrow
@@ -14204,7 +14204,7 @@ papers:
   date: 2026-07
   url: https://doi.org/10.5281/zenodo.21349417
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - CoreShare
   abstract: '★CONTACT US Website: https://www.ecfcsit.org/ Date:November 20-22, 2026
@@ -14245,7 +14245,7 @@ papers:
   date: 2023-12
   url: https://dx.doi.org/10.4103/efh.efh_344_23
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - William P. Burdick
   - Payal Bansal
@@ -14305,7 +14305,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.2139/ssrn.6064637
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Bidhan Lalit Parmar
   - Jenny Mead
@@ -14315,7 +14315,7 @@ papers:
   date: 2024-02
   url: https://dx.doi.org/10.1093/jrsssa/qnae011
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - R. Allan Reese
   abstract: 'What is the point, you might ask, of a Royal Statistical Society review
@@ -14372,7 +14372,7 @@ papers:
   date: 2026-03
   url: https://doi.org/10.5281/zenodo.19026590
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - A. Morris
   abstract: 'In IT operations, most of my focus has been on cloud infrastructure and
@@ -14409,43 +14409,42 @@ papers:
     that will be used for statistical purposes. Unscored questions will not be included
     in your final score. Cost and Registration When you take your mid-level Salesforce
     certification exam (Administrator or Developer), you will typically pay about
-    $200 USD for the actual exam, and, if you need to retake the exam, you will pay
-    about $100 USD. Depending on your home country, you may also be charged taxes
-    by the local government. Your entry-level certification (Salesforce Associate)
-    will cost you approximately $75 USD. The exam is delivered in a proctored testing
-    environment; either at a test centre, or online with remote proctoring. Topics
-    Typically Covered Salesforce has made some changes regarding the registration
-    for the exam and has integrated the registration process with the Pearson VUE
-    delivery systems. Administrator certification topics include: Configuration and
-    Setup Object Management and Customization User Access and Security Models Data
-    Management and Reporting Automation Tools (Workflow, Flow) Service & Sales Cloud
-    Functionality. Each of these is a core requirement of maintaining a Salesforce
-    environment. The exam is not very technical; however, it is deceptively difficult
-    in regards to your knowledge of the material. Common mistakes I made when preparing
-    to take the Administrator certification exam were: Memorizing features instead
-    of understanding the use cases for those features. Ignoring automation tools,
-    like Flow. Underestimating the questions pertaining to security and permission
-    models. Not doing enough practice with scenario-based questions. Each of these
-    last two points is very important. Reviewing documentation alone is rarely sufficient
-    to prepare you for the exam format. Difficulty Level and Common Mistakes The exam
-    is not extremely technical, but it is deceptively tricky. The most common mistakes
-    I saw while studying were: Memorizing features instead of understanding use cases
-    Ignoring automation tools like Flow Underestimating security and permission model
-    questions Not practicing scenario-based questions That last mistake is particularly
-    important. Reading documentation alone rarely prepares you for the exam format.
-    My First Study Approach (And Why It Failed) At first, I studied the way most IT
-    professionals do. I relied heavily on: Salesforce documentation Trailhead modules
-    Random blog tutorials These resources are excellent for understanding the platform
-    conceptually. But they did not prepare me for exam questions. The problem was
-    simple: real exam questions combine multiple concepts. For example: A scenario
-    might ask how to automate a sales process while respecting user permission restrictions
-    and keeping data reporting consistent. That requires understanding: automation
-    security reporting object structure After a few weeks of studying, I realized
-    I understood Salesforce reasonably well but still struggled to answer exam-style
-    questions quickly. That was when I decided to change my preparation strategy.
-    Why I Chose CERTIFICATION EXAM When I started searching for realistic practice
-    material, I found several exam simulation platforms. I chose CERTIFICATION EXAM
-    mainly for three reasons: The question structure resembled real exam scenarios
+    200 USD for the actual exam, and, if you need to retake the exam, you will pay
+    about 100 USD. Depending on your home country, you may also be charged taxes by
+    the local government. Your entry-level certification (Salesforce Associate) will
+    cost you approximately 75 USD. The exam is delivered in a proctored testing environment;
+    either at a test centre, or online with remote proctoring. Topics Typically Covered
+    Salesforce has made some changes regarding the registration for the exam and has
+    integrated the registration process with the Pearson VUE delivery systems. Administrator
+    certification topics include: Configuration and Setup Object Management and Customization
+    User Access and Security Models Data Management and Reporting Automation Tools
+    (Workflow, Flow) Service & Sales Cloud Functionality. Each of these is a core
+    requirement of maintaining a Salesforce environment. The exam is not very technical;
+    however, it is deceptively difficult in regards to your knowledge of the material.
+    Common mistakes I made when preparing to take the Administrator certification
+    exam were: Memorizing features instead of understanding the use cases for those
+    features. Ignoring automation tools, like Flow. Underestimating the questions
+    pertaining to security and permission models. Not doing enough practice with scenario-based
+    questions. Each of these last two points is very important. Reviewing documentation
+    alone is rarely sufficient to prepare you for the exam format. Difficulty Level
+    and Common Mistakes The exam is not extremely technical, but it is deceptively
+    tricky. The most common mistakes I saw while studying were: Memorizing features
+    instead of understanding use cases Ignoring automation tools like Flow Underestimating
+    security and permission model questions Not practicing scenario-based questions
+    That last mistake is particularly important. Reading documentation alone rarely
+    prepares you for the exam format. My First Study Approach (And Why It Failed)
+    At first, I studied the way most IT professionals do. I relied heavily on: Salesforce
+    documentation Trailhead modules Random blog tutorials These resources are excellent
+    for understanding the platform conceptually. But they did not prepare me for exam
+    questions. The problem was simple: real exam questions combine multiple concepts.
+    For example: A scenario might ask how to automate a sales process while respecting
+    user permission restrictions and keeping data reporting consistent. That requires
+    understanding: automation security reporting object structure After a few weeks
+    of studying, I realized I understood Salesforce reasonably well but still struggled
+    to answer exam-style questions quickly. That was when I decided to change my preparation
+    strategy. Why I Chose CERTIFICATION EXAM When I started searching for realistic
+    practice material, I found several exam simulation platforms. I chose CERTIFICATION
+    EXAM mainly for three reasons: The question structure resembled real exam scenarios
     The explanations focused on platform logic rather than memorization It allowed
     repeated practice under timed conditions This was the first time I used Salesforce
     Practice Exams seriously as a study method rather than just reading theory. And
@@ -14481,7 +14480,7 @@ papers:
     for Salesforce-related positions will differ greatly depending on where you’re
     located; however, the majority of positions pay a very fair wage. Here are the
     average annual salaries reported by industry surveys (note: these numbers are
-    approximations): The United States - approximately $90,000 - $120,000/year for
+    approximations): The United States - approximately 90,000 - $120,000/year for
     SFAs Europe - €60k-€90k depending on country/experience India - ₹8,00,000 - ₹2,000,000
     depending on skill set & certification levels Furthermore, because many organizations
     (e.g., finance, healthcare, SaaS, retail, and manufacturing) utilize Salesforce
@@ -14500,7 +14499,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.21900/j.alise.2026.2550
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Laura Saunders
   - Mei Zhang
@@ -14593,7 +14592,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.5281/zenodo.18731604
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Ryan Cichowski
   - Jakob Rodger
@@ -14644,7 +14643,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.5281/zenodo.18321202
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Matthew William Pidlysny
   abstract: 'Peer - Enhanced Peer System for Mathematical and Scientific FormulasForewordThis
@@ -14691,7 +14690,7 @@ papers:
   date: 2025-01
   url: https://doi.org/10.4103/jaha.jaha_3_26
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Jagtar Singh
   abstract: 'In the rapidly evolving landscape of healthcare in modern times , several
@@ -14748,7 +14747,7 @@ papers:
   date: 2024-11
   url: https://dx.doi.org/10.1111/jdv.20353
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Philipp Tschandl
   abstract: Digitization, computing and machine learning in dermatology have evolved
@@ -14818,7 +14817,7 @@ papers:
   date: 2024-01
   url: https://doi.org/10.55083/isbn.978-93-94435-58-2.cctttb122470
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - SANNY F. FERNANDEZ
   abstract: Human resource management is at the heart of every successful organization,
@@ -14897,7 +14896,7 @@ papers:
   date: 2024-06
   url: https://dx.doi.org/10.4324/9781003402718-138
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Lawrence J. Fennelly
   - Marianna A. Perry
@@ -15154,7 +15153,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.25136/2409-7802.2026.2.75628
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Ротко Андрей Геннадьевич
   abstract: The subject of the research is the regulation of investment consulting
@@ -15196,7 +15195,7 @@ papers:
   date: 2024-06
   url: https://doi.org/10.1097/01.asm.0001023704.89654.ec
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Kelly Wolfgang
   abstract: 'The Pulse| June 2024 Exploring Cryoneurolysis for Acute Pain Management
@@ -15229,7 +15228,7 @@ papers:
   date: 2025-01
   url: https://doi.org/10.5281/zenodo.21246854
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Leana Topper
   abstract: 'COURSE DESCRIPTION Society and Disease Management is an investigation
@@ -15273,7 +15272,7 @@ papers:
   date: 2026-04
   url: https://doi.org/10.32703/2664-2964-2026-59-48-56
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Корнійко Яна Русланівна
   - George Kovbatiuk
@@ -15345,7 +15344,7 @@ papers:
   date: 2024-02
   url: https://doi.org/10.1097/01.jaa.0001005656.80066.44
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Folusho E. Ogunfiditimi
   abstract: FigureWith presidential campaigns in full swing, it's safe to say the
@@ -15396,7 +15395,7 @@ papers:
   date: 2025-01
   url: https://doi.org/10.36676/978-81-980948-0-3
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Nidhi Gupta
   - Himanshu Arya
@@ -15449,7 +15448,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.5281/zenodo.18595940
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - DECCAN INTERNATIONAL ACADEMIC PUBLISHERS
   abstract: The rapid evolution of digital technologies, cloud computing, mobile platforms,
@@ -15502,7 +15501,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.4017/gt.2026.25.2.1382.3
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Kelly S. Steelman
   - Timothy Perr
@@ -15566,7 +15565,7 @@ papers:
   date: 2026-05
   url: https://doi.org/10.5281/zenodo.20048628
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - David E. James
   abstract: 'Before Booking the Exam I have worked as an IT professional mostly in
@@ -15696,7 +15695,7 @@ papers:
   date: 2024-01
   url: https://doi.org/10.1002/anbr.202300172
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Irem Bayindir‐Buchhalter
   abstract: Welcome to the 4th volume of Advanced NanoBiomed Research and the first
@@ -15760,7 +15759,7 @@ papers:
   date: 2024-10
   url: https://doi.org/10.5281/zenodo.13622536
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Benno Weck
   - Frederic Font
@@ -15816,7 +15815,7 @@ papers:
   date: 2026-05
   url: https://doi.org/10.5281/zenodo.20074296
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Patricia Brown
   abstract: 'I previously gained experience over the past 15 years being an IT Systems
@@ -15948,7 +15947,7 @@ papers:
   date: 2025-08
   url: https://doi.org/10.1097/01.asm.0001162288.48852.91
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Carol Ann B. Diachun
   abstract: 'In today''s rapidly evolving health care landscape, anesthesia educators
@@ -16109,7 +16108,7 @@ papers:
     use data, learning analytics, and adaptive technologies to personalize medical
     education. This initiative aligns with the American Medical Association''s recent
     “Transforming Lifelong Learning Through Precision Education” initiative, which
-    is investing $12 million to support precision education systems. The task force
+    is investing 12 million to support precision education systems. The task force
     will increase awareness of precision education approaches, convene members interested
     in data-driven strategies, share tools and frameworks for adaptive learning, support
     collaborative scholarship, and align with national trends in competency-based
@@ -16126,10 +16125,10 @@ papers:
     space for participants to receive expert feedback on proposed studies from leaders
     in anesthesiology and medical education. The committee also reviews abstracts
     on educational research and curricula for presentation at the annual spring meeting.
-    We recognize excellence through the Philip Liu Awards ($1,000) for innovations
-    in research and curriculum and the SEAd Sprout Awards ($500) for the best abstracts
+    We recognize excellence through the Philip Liu Awards (1,000) for innovations
+    in research and curriculum and the SEAd Sprout Awards (500) for the best abstracts
     from trainees. The highlight of their work is the highly competitive SEAd Grant,
-    which offers $10,000 in funding to support junior investigators in launching their
+    which offers 10,000 in funding to support junior investigators in launching their
     research projects. Global outreach and collaboration Through initiatives like
     the SEA-HVO Traveling Fellowship, SEA extends its educational impact globally.
     Senior residents approved for these fellowships spend four weeks teaching anesthesia
@@ -16171,7 +16170,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.24461372
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - instamatch365
   abstract: 'Digital entertainment and online gaming platforms have become increasingly
@@ -16301,7 +16300,7 @@ papers:
   date: 2025-07
   url: https://doi.org/10.3389/frfst.2025.1647333
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Maria Grazia Corradini
   - Noemí Zaritzky
@@ -16390,7 +16389,7 @@ papers:
   date: 2025-01
   url: https://doi.org/10.64187/ain.2025010101
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Yun Guan
   abstract: 'It is with great excitement and a deep sense of responsibility that I
@@ -16460,7 +16459,7 @@ papers:
   date: 2024-12
   url: https://avesis.deu.edu.tr/publication/details/55d15896-7407-489e-bd59-bb82e4acd04e/oai
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Lütfiye Özge Güney
   - Şirin Nur Yacı
@@ -16511,7 +16510,7 @@ papers:
   date: 2025-01
   url: https://doi.org/10.22541/au.173627635.55731072/v1
   category: method
-  subcategory: ''
+  subcategory: agentic
   authors:
   - Paulo H. Leocadio
   abstract: 'Chapter 9 – Build Your Own AlphaZero AIAlphaZero is one of the most significant
@@ -16550,7 +16549,7 @@ papers:
   date: 2024-01
   url: https://ecp.ep.liu.se/index.php/sims/index
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors: []
   abstract: 'The Second SIMS EUROSIM conference on Simulation and Modelling (SIMS
     EUROSIM 2024) and 65th SIMS conference on Simulation and Modelling (SIMS 2024)
@@ -16611,7 +16610,7 @@ papers:
   date: 2025-01
   url: https://doi.org/10.31673/2409-7292.2025.014076
   category: application
-  subcategory: ''
+  subcategory: agentic
   authors:
   - О. Р. Коваль
   - О. І. Гарасимчук
@@ -16677,7 +16676,7 @@ papers:
     vol 529. Springer, Cham. https://doi.org/10.1007/978-3-319-47898-2_14.'
   venue: Modern information security
 - title: Hot Topic “My Fandom &gt; Your Fandom” t-shirt
-  date: ''
+  date: 2023-03
   url: https://doi.org/10.3998/mpub.12315327.cmp.7
   category: survey
   subcategory: hybrid
@@ -16877,7 +16876,7 @@ papers:
   doi: 10.1371/journal.pone.0362392
   venue: MED
 - title: Let Us Prove That We Value Our Kids’ Lives!
-  date: ''
+  date: 2026-10
   url: https://europepmc.org/article/pmc/PMC13676338
   category: application
   subcategory: non-agentic

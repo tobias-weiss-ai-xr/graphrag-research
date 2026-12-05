@@ -197,21 +197,76 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**0 papers** across **1 categories**.  
+**262 papers** across **3 categories**.  
+Sources: **arXiv** 3 (1%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| unknown | **0** | 0 | ░░░░░░░░░░░░ |
+| application | **203** | 102 | ████████████ |
+| method | **50** | 25 | ███░░░░░░░░░ |
+| survey | **9** | 0 | █░░░░░░░░░░░ |
+
+### By year
+
+| Year | Papers | |
+|------|--------|-|
+| 2012 | 3 | █░░░░░░░░░░░ |
+| 2014 | 1 | █░░░░░░░░░░░ |
+| 2018 | 1 | █░░░░░░░░░░░ |
+| 2020 | 2 | █░░░░░░░░░░░ |
+| 2023 | 6 | █░░░░░░░░░░░ |
+| 2024 | 64 | ██████░░░░░░ |
+| 2025 | 62 | ██████░░░░░░ |
+| 2026 | 123 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Unknown | 0 | 0.0/mo | 0% | 0 |
+| Method | 50 | 2.1/mo | 50% | 177 |
+| Application | 203 | 8.5/mo | 50% | 150 |
+| Survey | 9 | 0.0/mo | 0% | -100 |
 
-*Generated 2026-11 by `scripts/standard_stats.py`.*
+### Trending keywords
+
+| Keyword | Papers | Burst |
+|---------|--------|-------|
+| real-world | 53 | 1.44 |
+| scalable | 6 | 1.38 |
+| benchmark | 4 | 1.38 |
+| autonomous | 9 | 1.33 |
+| framework | 32 | 1.16 |
+| evaluation | 22 | 1.16 |
+| learning | 51 | 1.11 |
+| dataset | 11 | 1.08 |
+
+### Top venues
+
+| Venue | Papers |
+|-------|--------|
+| Zenodo (CERN European Organization for Nuclear Research) | 55 |
+| Cambridge University Press eBooks | 27 |
+| CRC Press eBooks | 9 |
+| MED | 9 |
+| IntechOpen eBooks | 5 |
+| Figshare | 3 |
+| Wiley eBooks | 3 |
+| ASEE Annual Conference & Exposition | 3 |
+| Iterative International Publishers eBooks | 2 |
+| De Gruyter eBooks | 2 |
+
+### Research gaps (thinnest cells)
+
+| Cell | Papers |
+|------|--------|
+| `survey/hybrid` | 9 |
+| `application/non-agentic` | 10 |
+| `method/agentic` | 50 |
+| `application/agentic` | 193 |
+
+*Generated 2026-12 by `scripts/standard_stats.py`.*
 
 <!-- END CORPUS STATISTICS -->
 

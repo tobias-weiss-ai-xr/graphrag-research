@@ -1,31 +1,1570 @@
 {
  "categories": [
   {
-   "id": "unknown",
-   "name": "unknown",
-   "count": 0,
-   "trajectory": {},
+   "id": "application",
+   "name": "Applications",
+   "count": 203,
+   "trajectory": {
+    "2023": 3,
+    "2024": 51,
+    "2025": 50,
+    "2026": 99
+   },
    "momentum": {
-    "id": "unknown",
-    "name": "Unknown",
-    "total": 0,
+    "id": "application",
+    "name": "Application",
+    "total": 203,
+    "recent": 102,
+    "prior": 51,
+    "growth_pct": 100.0,
+    "recent_share": 0.502,
+    "papers_per_month": 8.5,
+    "score": 150.2
+   }
+  },
+  {
+   "id": "method",
+   "name": "Methods & Architectures",
+   "count": 50,
+   "trajectory": {
+    "2023": 2,
+    "2024": 13,
+    "2025": 11,
+    "2026": 24
+   },
+   "momentum": {
+    "id": "method",
+    "name": "Method",
+    "total": 50,
+    "recent": 25,
+    "prior": 11,
+    "growth_pct": 127.3,
+    "recent_share": 0.5,
+    "papers_per_month": 2.1,
+    "score": 177.3
+   }
+  },
+  {
+   "id": "survey",
+   "name": "Surveys & Taxonomies",
+   "count": 9,
+   "trajectory": {
+    "2012": 3,
+    "2014": 1,
+    "2018": 1,
+    "2020": 2,
+    "2023": 1,
+    "2025": 1
+   },
+   "momentum": {
+    "id": "survey",
+    "name": "Survey",
+    "total": 9,
     "recent": 0,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 0,
+    "prior": 1,
+    "growth_pct": -100.0,
+    "recent_share": 0.0,
     "papers_per_month": 0.0,
-    "score": 0
+    "score": -100.0
    }
   }
  ],
  "subcategories": [
   {
-   "id": "unknown",
-   "name": "unknown",
-   "count": 0
+   "id": "agentic",
+   "name": "Agentic",
+   "count": 243
+  },
+  {
+   "id": "hybrid",
+   "name": "Hybrid",
+   "count": 9
+  },
+  {
+   "id": "non-agentic",
+   "name": "Non-Agentic",
+   "count": 10
   }
  ],
- "timeline": [],
- "venues": [],
- "keyword_bursts": []
+ "timeline": [
+  [
+   "2012-01",
+   "survey",
+   "hybrid"
+  ],
+  [
+   "2012-01",
+   "survey",
+   "hybrid"
+  ],
+  [
+   "2012-10",
+   "survey",
+   "hybrid"
+  ],
+  [
+   "2014-01",
+   "survey",
+   "hybrid"
+  ],
+  [
+   "2018-01",
+   "survey",
+   "hybrid"
+  ],
+  [
+   "2020-01",
+   "survey",
+   "hybrid"
+  ],
+  [
+   "2020-08",
+   "survey",
+   "hybrid"
+  ],
+  [
+   "2023-03",
+   "survey",
+   "hybrid"
+  ],
+  [
+   "2023-12",
+   "application",
+   "agentic"
+  ],
+  [
+   "2023-12",
+   "application",
+   "agentic"
+  ],
+  [
+   "2023-12",
+   "application",
+   "agentic"
+  ],
+  [
+   "2023-12",
+   "method",
+   "agentic"
+  ],
+  [
+   "2023-12",
+   "method",
+   "agentic"
+  ],
+  [
+   "2024-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-02",
+   "method",
+   "agentic"
+  ],
+  [
+   "2024-03",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-03",
+   "method",
+   "agentic"
+  ],
+  [
+   "2024-03",
+   "method",
+   "agentic"
+  ],
+  [
+   "2024-03",
+   "method",
+   "agentic"
+  ],
+  [
+   "2024-03",
+   "method",
+   "agentic"
+  ],
+  [
+   "2024-04",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-04",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-04",
+   "method",
+   "agentic"
+  ],
+  [
+   "2024-05",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-05",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-05",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-05",
+   "method",
+   "agentic"
+  ],
+  [
+   "2024-05",
+   "method",
+   "agentic"
+  ],
+  [
+   "2024-06",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-06",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-06",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-06",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-06",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-07",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-07",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-07",
+   "method",
+   "agentic"
+  ],
+  [
+   "2024-07",
+   "method",
+   "agentic"
+  ],
+  [
+   "2024-07",
+   "method",
+   "agentic"
+  ],
+  [
+   "2024-08",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-08",
+   "method",
+   "agentic"
+  ],
+  [
+   "2024-09",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-09",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-09",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-09",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-10",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-10",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-10",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-11",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-11",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-12",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-12",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-12",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-12",
+   "application",
+   "agentic"
+  ],
+  [
+   "2024-12",
+   "method",
+   "agentic"
+  ],
+  [
+   "2025-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-01",
+   "method",
+   "agentic"
+  ],
+  [
+   "2025-01",
+   "method",
+   "agentic"
+  ],
+  [
+   "2025-01",
+   "method",
+   "agentic"
+  ],
+  [
+   "2025-01",
+   "survey",
+   "hybrid"
+  ],
+  [
+   "2025-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-02",
+   "method",
+   "agentic"
+  ],
+  [
+   "2025-03",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-03",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-03",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-03",
+   "method",
+   "agentic"
+  ],
+  [
+   "2025-04",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-05",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-05",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-06",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-06",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-06",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-06",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-06",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-07",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-07",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-07",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-07",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-07",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-07",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-07",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-07",
+   "method",
+   "agentic"
+  ],
+  [
+   "2025-08",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-08",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-09",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-09",
+   "method",
+   "agentic"
+  ],
+  [
+   "2025-09",
+   "method",
+   "agentic"
+  ],
+  [
+   "2025-10",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-10",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-10",
+   "method",
+   "agentic"
+  ],
+  [
+   "2025-11",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-11",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-11",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-11",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-11",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-11",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-11",
+   "method",
+   "agentic"
+  ],
+  [
+   "2025-12",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-12",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-12",
+   "application",
+   "agentic"
+  ],
+  [
+   "2025-12",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "non-agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "non-agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "non-agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "non-agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "non-agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "non-agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "non-agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "non-agentic"
+  ],
+  [
+   "2026-01",
+   "application",
+   "non-agentic"
+  ],
+  [
+   "2026-01",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-01",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-01",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-02",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-03",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-03",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-03",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-03",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-03",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-03",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-03",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-03",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-03",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-03",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-03",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-03",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-03",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-04",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-04",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-04",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-04",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-04",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-04",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-04",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-05",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-05",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-05",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-05",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-05",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-05",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-05",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-05",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-05",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-06",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-06",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-06",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-06",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-06",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-07",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-07",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-07",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-07",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-07",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-07",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-08",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-08",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-09",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-09",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-09",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-09",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-09",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-09",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-09",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-10",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-10",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-10",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-10",
+   "application",
+   "non-agentic"
+  ],
+  [
+   "2026-10",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-10",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-10",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-11",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-11",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-11",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-11",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-11",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-11",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-11",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-11",
+   "application",
+   "agentic"
+  ],
+  [
+   "2026-11",
+   "method",
+   "agentic"
+  ],
+  [
+   "2026-11",
+   "method",
+   "agentic"
+  ]
+ ],
+ "venues": [
+  {
+   "name": "Zenodo (CERN European Organization for Nuclear Research)",
+   "papers": 55
+  },
+  {
+   "name": "Cambridge University Press eBooks",
+   "papers": 27
+  },
+  {
+   "name": "CRC Press eBooks",
+   "papers": 9
+  },
+  {
+   "name": "MED",
+   "papers": 9
+  },
+  {
+   "name": "IntechOpen eBooks",
+   "papers": 5
+  },
+  {
+   "name": "Figshare",
+   "papers": 3
+  },
+  {
+   "name": "Wiley eBooks",
+   "papers": 3
+  },
+  {
+   "name": "ASEE Annual Conference & Exposition",
+   "papers": 3
+  },
+  {
+   "name": "Iterative International Publishers eBooks",
+   "papers": 2
+  },
+  {
+   "name": "De Gruyter eBooks",
+   "papers": 2
+  },
+  {
+   "name": "Lecture notes in computer science",
+   "papers": 2
+  },
+  {
+   "name": "SSRN Electronic Journal",
+   "papers": 2
+  },
+  {
+   "name": "UiTM Institutional Repositories (Universiti Teknologi MARA)",
+   "papers": 2
+  },
+  {
+   "name": "ASA Monitor",
+   "papers": 2
+  },
+  {
+   "name": "PAJ A Journal of Performance and Art",
+   "papers": 1
+  }
+ ],
+ "keyword_bursts": [
+  {
+   "keyword": "real-world",
+   "recent": 53,
+   "total": 76,
+   "burst_score": 1.44,
+   "recent_share": 0.4173
+  },
+  {
+   "keyword": "scalable",
+   "recent": 6,
+   "total": 9,
+   "burst_score": 1.38,
+   "recent_share": 0.0472
+  },
+  {
+   "keyword": "benchmark",
+   "recent": 4,
+   "total": 6,
+   "burst_score": 1.38,
+   "recent_share": 0.0315
+  },
+  {
+   "keyword": "autonomous",
+   "recent": 9,
+   "total": 14,
+   "burst_score": 1.33,
+   "recent_share": 0.0709
+  },
+  {
+   "keyword": "framework",
+   "recent": 32,
+   "total": 57,
+   "burst_score": 1.16,
+   "recent_share": 0.252
+  },
+  {
+   "keyword": "evaluation",
+   "recent": 22,
+   "total": 39,
+   "burst_score": 1.16,
+   "recent_share": 0.1732
+  },
+  {
+   "keyword": "learning",
+   "recent": 51,
+   "total": 95,
+   "burst_score": 1.11,
+   "recent_share": 0.4016
+  },
+  {
+   "keyword": "dataset",
+   "recent": 11,
+   "total": 21,
+   "burst_score": 1.08,
+   "recent_share": 0.0866
+  },
+  {
+   "keyword": "system",
+   "recent": 107,
+   "total": 218,
+   "burst_score": 1.01,
+   "recent_share": 0.8425
+  },
+  {
+   "keyword": "tool",
+   "recent": 39,
+   "total": 81,
+   "burst_score": 0.99,
+   "recent_share": 0.3071
+  },
+  {
+   "keyword": "application",
+   "recent": 96,
+   "total": 203,
+   "burst_score": 0.98,
+   "recent_share": 0.7559
+  },
+  {
+   "keyword": "model",
+   "recent": 45,
+   "total": 95,
+   "burst_score": 0.98,
+   "recent_share": 0.3543
+  },
+  {
+   "keyword": "review",
+   "recent": 39,
+   "total": 84,
+   "burst_score": 0.96,
+   "recent_share": 0.3071
+  },
+  {
+   "keyword": "analysis",
+   "recent": 33,
+   "total": 72,
+   "burst_score": 0.95,
+   "recent_share": 0.2598
+  },
+  {
+   "keyword": "method",
+   "recent": 47,
+   "total": 113,
+   "burst_score": 0.86,
+   "recent_share": 0.3701
+  }
+ ]
 }
