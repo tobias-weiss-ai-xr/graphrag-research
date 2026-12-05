@@ -7,12 +7,12 @@
 
 # ── Topic ────────────────────────────────────────────────────────────────────
 topic:
-  name: "Your Research Topic"          # shown in README header
-  short: "your-topic"                  # used in URLs, badges, docs paths
-  description: "Short description of the research field covered by this corpus."
+  name: "GraphRAG Research"          # shown in README header
+  short: "graphrag"                  # used in URLs, badges, docs paths
+  description: "Graph retrieval-augmented generation: knowledge graphs combined with LLMs for grounded, multi-hop reasoning."
   # Optional: GitHub Pages URL shown in the auto-generated README statistics section
   # github_pages: "https://ORG.github.io/your-topic"
-  openalex_mailto: "research@your-org.example"  # polite-pool email for OpenAlex API
+  openalex_mailto: "graphrag@tobias-weiss.org"  # polite-pool email for OpenAlex API
 
 # ── Taxonomy ─────────────────────────────────────────────────────────────────
 # Categories = the main axis of your review (e.g. methods, applications, …).
