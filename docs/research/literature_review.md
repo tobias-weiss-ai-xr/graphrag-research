@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-06  
-**Corpus:** 262 papers across 3 categories
+**Generated:** 2026-12-08  
+**Corpus:** 265 papers across 3 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,7 +11,7 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Applications | 203 |
+| 1 | Applications | 206 |
 | 2 | Methods & Architectures | 50 |
 | 3 | Surveys & Taxonomies | 9 |
 
@@ -25,7 +25,7 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Method | 50 | 25 | 11 | +127% | 50% | 2.1 |
-| Application | 203 | 102 | 51 | +100% | 50% | 8.5 |
+| Application | 206 | 103 | 51 | +102% | 50% | 8.6 |
 | Survey | 9 | 0 | 1 | -100% | 0% | 0.0 |
 
 ---
@@ -34,6 +34,7 @@
 
 | Cell | Papers |
 |------|--------:|
+| `application/` | 3 |
 | `survey/hybrid` | 9 |
 | `application/non-agentic` | 10 |
 | `method/agentic` | 50 |
@@ -46,13 +47,13 @@
 
 ### Applications (`application`)
 
-**Corpus size:** 203 papers
+**Corpus size:** 206 papers
 
 **Recent papers:**
 
+- [2026-12] Agent-Based Modeling in Finance — Living Systems Textbooks, Volume 16 — https://doi.org/10.5281/zenodo.24863324
 - [2026-11] Generative AI and Large Language Models: From Fundamentals to Intelligent Applications: LLMs, P — https://doi.org/10.5281/zenodo.24363206
 - [2026-11] Artificial Intelligence and Machine Learning: Foundations, Algorithms, and Real-World Applicati — https://doi.org/10.5281/zenodo.24357584
-- [2026-11] Generative AI in Financial Systems and Banking Forensics — https://doi.org/10.1201/9781003658368-6
 
 ---
 
