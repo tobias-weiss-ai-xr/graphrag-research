@@ -16,7 +16,7 @@
 | 3 | Surveys & Taxonomies | 9 |
 
 **Time span:** 2012–2026 (median year 2023)
-**Dominant aspects:** Agentic (240), Non-Agentic (10), Hybrid (9)
+**Dominant aspects:** Agentic (243), Non-Agentic (10), Hybrid (9)
 
 ---
 
@@ -34,11 +34,10 @@
 
 | Cell | Papers |
 |------|--------:|
-| `application/` | 3 |
 | `survey/hybrid` | 9 |
 | `application/non-agentic` | 10 |
 | `method/agentic` | 49 |
-| `application/agentic` | 191 |
+| `application/agentic` | 194 |
 
 ---
 

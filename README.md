@@ -261,11 +261,10 @@ Sources: **arXiv** 3 (1%).
 
 | Cell | Papers |
 |------|--------|
-| `application/` | 3 |
 | `survey/hybrid` | 9 |
 | `application/non-agentic` | 10 |
 | `method/agentic` | 49 |
-| `application/agentic` | 191 |
+| `application/agentic` | 194 |
 
 *Generated 2026-12 by `scripts/standard_stats.py`.*
 

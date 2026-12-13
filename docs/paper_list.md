@@ -82,6 +82,7 @@
 
 ##### 2026
 
+- [2026] **Agent-Based Modeling in Finance — Living Systems Textbooks, Volume 16** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24863324)]
 - [2026] **Generative AI and Large Language Models: From Fundamentals to Intelligent Applications: LLMs, Prompt Engineering, RAG, and AI Applications** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24363206)]
 - [2026] **Artificial Intelligence and Machine Learning: Foundations, Algorithms, and Real-World Applications** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24357584)]
 - [2026] **Generative AI in Financial Systems and Banking Forensics** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781003658368-6)]
@@ -276,6 +277,8 @@
 - [2024] **HUMAN RESOURCE MANAGEMENT** [[paper](https://doi.org/10.55083/isbn.978-93-94435-58-2.cctttb122470)]
 - [2024] **Nanomedicine, Bioengineering and Biomaterials Research for Everyone** *Advanced NanoBiomed Research* [[paper](https://doi.org/10.1002/anbr.202300172)]
 - [2024] **The Proceedings of the 65th International Conference of Scandinavian Simulation Society SIMS 2024 and the Second SIMS-EUROSIM conference in Oulu, Finland September 11-12, 2024** *NVA (Nasjonalt vitenarkiv)* [[paper](https://ecp.ep.liu.se/index.php/sims/index)]
+- [2024] **Organizer message for the 15th symposium on green networking and computing (SGNC 2024)** *CROSBI - Croatian Scientific Bibliography (CroRIS)* [[paper](https://www.croris.hr/crosbi/publikacija/resolve/croris/868022)]
+- [2024] **Proceedings Book - International Conference on Multidisciplinary Sciences and Technological Developments (ICMUSTED 2024)** *CROSBI - Croatian Scientific Bibliography (CroRIS)* [[paper](https://www.croris.hr/crosbi/publikacija/resolve/croris/862689)]
 
 ##### 2023
 
