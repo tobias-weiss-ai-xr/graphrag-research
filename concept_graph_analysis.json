@@ -1,0 +1,438 @@
+{
+  "stats": {
+    "nodes": 24,
+    "edges": 40,
+    "components": 1,
+    "communities": 1,
+    "modularity": -8.2131
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "term": "Applications",
+      "kind": "taxonomy",
+      "df": 204,
+      "degree": 13,
+      "weighted_degree": 80,
+      "degree_centrality": 0.5652,
+      "pagerank": 0.213243,
+      "betweenness": 42.75,
+      "clustering": 0.1923
+    },
+    {
+      "id": 2,
+      "term": "framework",
+      "kind": "curated",
+      "df": 37,
+      "degree": 10,
+      "weighted_degree": 67,
+      "degree_centrality": 0.4348,
+      "pagerank": 0.165747,
+      "betweenness": 7.6288,
+      "clustering": 0.4889
+    },
+    {
+      "id": 1,
+      "term": "Methods & Architectures",
+      "kind": "taxonomy",
+      "df": 49,
+      "degree": 12,
+      "weighted_degree": 54,
+      "degree_centrality": 0.5217,
+      "pagerank": 0.146633,
+      "betweenness": 29.75,
+      "clustering": 0.2273
+    },
+    {
+      "id": 6,
+      "term": "qualitative",
+      "kind": "curated",
+      "df": 11,
+      "degree": 6,
+      "weighted_degree": 23,
+      "degree_centrality": 0.2609,
+      "pagerank": 0.061042,
+      "betweenness": 1.0455,
+      "clustering": 0.8
+    },
+    {
+      "id": 4,
+      "term": "experiment",
+      "kind": "curated",
+      "df": 12,
+      "degree": 5,
+      "weighted_degree": 22,
+      "degree_centrality": 0.2174,
+      "pagerank": 0.058519,
+      "betweenness": 0.5455,
+      "clustering": 0.9
+    },
+    {
+      "id": 3,
+      "term": "survey",
+      "kind": "curated",
+      "df": 13,
+      "degree": 5,
+      "weighted_degree": 20,
+      "degree_centrality": 0.2174,
+      "pagerank": 0.054298,
+      "betweenness": 0.5455,
+      "clustering": 0.9
+    },
+    {
+      "id": 10,
+      "term": "quantitative",
+      "kind": "curated",
+      "df": 7,
+      "degree": 5,
+      "weighted_degree": 17,
+      "degree_centrality": 0.2174,
+      "pagerank": 0.048207,
+      "betweenness": 0.7955,
+      "clustering": 0.8
+    },
+    {
+      "id": 7,
+      "term": "interview",
+      "kind": "curated",
+      "df": 10,
+      "degree": 5,
+      "weighted_degree": 16,
+      "degree_centrality": 0.2174,
+      "pagerank": 0.04727,
+      "betweenness": 1.2121,
+      "clustering": 0.7
+    },
+    {
+      "id": 5,
+      "term": "dataset",
+      "kind": "curated",
+      "df": 12,
+      "degree": 4,
+      "weighted_degree": 16,
+      "degree_centrality": 0.1739,
+      "pagerank": 0.046088,
+      "betweenness": 0.5455,
+      "clustering": 0.8333
+    },
+    {
+      "id": 9,
+      "term": "case study",
+      "kind": "curated",
+      "df": 8,
+      "degree": 3,
+      "weighted_degree": 11,
+      "degree_centrality": 0.1304,
+      "pagerank": 0.033936,
+      "betweenness": 0.5455,
+      "clustering": 0.6667
+    },
+    {
+      "id": 13,
+      "term": "systematic review",
+      "kind": "curated",
+      "df": 5,
+      "degree": 4,
+      "weighted_degree": 9,
+      "degree_centrality": 0.1739,
+      "pagerank": 0.029815,
+      "betweenness": 0.5455,
+      "clustering": 0.8333
+    },
+    {
+      "id": 12,
+      "term": "peer review",
+      "kind": "curated",
+      "df": 6,
+      "degree": 3,
+      "weighted_degree": 8,
+      "degree_centrality": 0.1304,
+      "pagerank": 0.028077,
+      "betweenness": 0.5455,
+      "clustering": 0.6667
+    },
+    {
+      "id": 14,
+      "term": "benchmark",
+      "kind": "curated",
+      "df": 4,
+      "degree": 2,
+      "weighted_degree": 4,
+      "degree_centrality": 0.087,
+      "pagerank": 0.018523,
+      "betweenness": 0.5455,
+      "clustering": 0.0
+    },
+    {
+      "id": 11,
+      "term": "literature review",
+      "kind": "curated",
+      "df": 6,
+      "degree": 1,
+      "weighted_degree": 4,
+      "degree_centrality": 0.0435,
+      "pagerank": 0.018438,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 15,
+      "term": "open access",
+      "kind": "curated",
+      "df": 3,
+      "degree": 1,
+      "weighted_degree": 3,
+      "degree_centrality": 0.0435,
+      "pagerank": 0.016172,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 16,
+      "term": "taxonomy",
+      "kind": "curated",
+      "df": 2,
+      "degree": 1,
+      "weighted_degree": 2,
+      "degree_centrality": 0.0435,
+      "pagerank": 0.013991,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 8,
+      "term": "Surveys & Taxonomies",
+      "kind": "taxonomy",
+      "df": 9,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 17,
+      "term": "Evaluation & Benchmarks",
+      "kind": "taxonomy",
+      "df": 0,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 18,
+      "term": "meta analysis",
+      "kind": "curated",
+      "df": 0,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 19,
+      "term": "mixed methods",
+      "kind": "curated",
+      "df": 0,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 20,
+      "term": "reproducibility",
+      "kind": "curated",
+      "df": 0,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 21,
+      "term": "research gap",
+      "kind": "curated",
+      "df": 0,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 22,
+      "term": "grounded theory",
+      "kind": "curated",
+      "df": 0,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 23,
+      "term": "triangulation",
+      "kind": "curated",
+      "df": 0,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    }
+  ],
+  "communities": [
+    {
+      "size": 16,
+      "members": [
+        "Applications",
+        "Methods & Architectures",
+        "benchmark",
+        "case study",
+        "dataset",
+        "experiment",
+        "framework",
+        "interview",
+        "literature review",
+        "open access",
+        "peer review",
+        "qualitative",
+        "quantitative",
+        "survey",
+        "systematic review",
+        "taxonomy"
+      ]
+    }
+  ],
+  "top_hubs": [
+    "Applications",
+    "framework",
+    "Methods & Architectures",
+    "qualitative",
+    "experiment",
+    "survey",
+    "quantitative",
+    "interview",
+    "dataset",
+    "case study"
+  ],
+  "bridge_nodes": [
+    "Applications",
+    "Methods & Architectures",
+    "framework",
+    "interview",
+    "qualitative",
+    "quantitative",
+    "experiment",
+    "survey",
+    "dataset",
+    "case study"
+  ],
+  "bridge_edges": [
+    {
+      "source": "Methods & Architectures",
+      "target": "taxonomy",
+      "weight": 2,
+      "edge_betweenness": 15.0
+    },
+    {
+      "source": "Applications",
+      "target": "open access",
+      "weight": 3,
+      "edge_betweenness": 15.0
+    },
+    {
+      "source": "Applications",
+      "target": "literature review",
+      "weight": 4,
+      "edge_betweenness": 15.0
+    },
+    {
+      "source": "Applications",
+      "target": "benchmark",
+      "weight": 2,
+      "edge_betweenness": 8.5455
+    },
+    {
+      "source": "Applications",
+      "target": "peer review",
+      "weight": 4,
+      "edge_betweenness": 7.7121
+    },
+    {
+      "source": "Methods & Architectures",
+      "target": "benchmark",
+      "weight": 2,
+      "edge_betweenness": 7.5455
+    },
+    {
+      "source": "Applications",
+      "target": "case study",
+      "weight": 5,
+      "edge_betweenness": 6.8788
+    },
+    {
+      "source": "Methods & Architectures",
+      "target": "peer review",
+      "weight": 2,
+      "edge_betweenness": 6.7121
+    },
+    {
+      "source": "Applications",
+      "target": "systematic review",
+      "weight": 3,
+      "edge_betweenness": 6.4621
+    },
+    {
+      "source": "Applications",
+      "target": "dataset",
+      "weight": 5,
+      "edge_betweenness": 6.3788
+    },
+    {
+      "source": "Applications",
+      "target": "experiment",
+      "weight": 7,
+      "edge_betweenness": 6.1288
+    },
+    {
+      "source": "Applications",
+      "target": "survey",
+      "weight": 10,
+      "edge_betweenness": 6.1288
+    },
+    {
+      "source": "Applications",
+      "target": "interview",
+      "weight": 6,
+      "edge_betweenness": 6.0455
+    },
+    {
+      "source": "Applications",
+      "target": "quantitative",
+      "weight": 2,
+      "edge_betweenness": 6.0455
+    },
+    {
+      "source": "Methods & Architectures",
+      "target": "case study",
+      "weight": 3,
+      "edge_betweenness": 5.8788
+    }
+  ]
+}
