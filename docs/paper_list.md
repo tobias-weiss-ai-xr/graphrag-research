@@ -15,7 +15,6 @@
 
 ##### 2026
 
-- [2026] **Snoika Foundation: Enterprise Architecture Specification & Benchmark Report (2026)** *Figshare* [[paper](https://doi.org/10.6084/m9.figshare.35147899)]
 - [2026] **A Practitioner Framework for Evaluating Search Engine Optimization (SEO) Service Providers: Criteria, Red Flags and Measurement for Small and Mid-Sized Businesses in Noida, India** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24492714)]
 - [2026] **An Architectural Approach to Level Design** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781003607212)]
 - [2026] **Editorial** *JUCS - Journal of Universal Computer Science* [[paper](https://doi.org/10.3897/jucs.220760)]
@@ -89,7 +88,6 @@
 - [2026] **kavitaj11/ai-quality-queens: AI Quality Queens v1.0.0 — QA Automation Mastery System** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24384799)]
 - [2026] **Machine Learning Careers in 2026: Emerging Opportunities, Essential Skills, Industrial Applications, and Future Career Pathways** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24125504)]
 - [2026] **Plaksha University Admissions Explained: Programs, Rounds and Preparation** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24395322)]
-- [2026] **Questioning AI: Four Perspectives** *Proceedings of the ALISE Annual Conference* [[paper](https://doi.org/10.21900/j.alise.2026.2550)]
 - [2026] **Instamatch365 Login & Sign Up Guide 2026: App, Games and Complete User Guide** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24461372)]
 - [2026] **Core Techniques for Semantic Data Lake Systems** *VBN Forskningsportal (Aalborg Universitet)* [[paper](https://doi.org/10.54337/aau860829491)]
 - [2026] **Precision Dentistry** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23729693)]
@@ -164,7 +162,6 @@
 - [2026] **Applied AI Engineering for Developers: Building Intelligent Applications at Scale** [[paper](https://doi.org/10.63345/wp-978-93-7559-963-0)]
 - [2026] **Digital Systems Design by Dr. V. Rajakani, Dr. R. Rajaganapathi, Dr. N. Prathap, Mr. R. Hariharan** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18595450)]
 - [2026] **SuSChemE-SUSTENS2** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18253757)]
-- [2026] **Advanced Electronic Packaging Fundamentals, Materials and Processing** [[paper](https://doi.org/10.58915/bk2025.035)]
 - [2026] **Calibration: A Technician's Guide** *Wiley eBooks* [[paper](https://doi.org/10.1002/9781394442218)]
 - [2026] **Replication package of the paper "Machine Learning in the Wild: Early Evidence of Non-Compliant ML-Automation in Open-Source Software"** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18335921)]
 - [2026] **Bridging Research and Practice in Health & Social Work: Publishing Perspectives from NASW Press Editors and Authors** *Health & Social Work* [[paper](https://doi.org/10.1093/hsw/hlaf057)]
