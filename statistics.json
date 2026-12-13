@@ -1,0 +1,406 @@
+{
+  "metadata": {
+    "total_papers": 262,
+    "generated_date": "2026-12",
+    "taxonomy": {
+      "categories": 3,
+      "subcategories": 3,
+      "total_cells": 9,
+      "filled_cells": 4,
+      "saturation": 44.4,
+      "empty_cells": 5
+    },
+    "analysis_window": {
+      "last_12m_start": "2025-12"
+    }
+  },
+  "by_category": {
+    "application": 204,
+    "method": 49,
+    "survey": 9
+  },
+  "by_subcategory": {
+    "agentic": 243,
+    "hybrid": 9,
+    "non-agentic": 10
+  },
+  "by_year": {
+    "2012": 3,
+    "2014": 1,
+    "2018": 1,
+    "2020": 2,
+    "2023": 6,
+    "2024": 66,
+    "2025": 62,
+    "2026": 121
+  },
+  "by_cell": {
+    "application/agentic": 194,
+    "method/agentic": 49,
+    "application/non-agentic": 10,
+    "survey/hybrid": 9
+  },
+  "emerging_themes_12m": [
+    {
+      "keyword": "real-world",
+      "papers": 54
+    },
+    {
+      "keyword": "scalable",
+      "papers": 6
+    },
+    {
+      "keyword": "autonomous",
+      "papers": 9
+    },
+    {
+      "keyword": "benchmark",
+      "papers": 3
+    },
+    {
+      "keyword": "framework",
+      "papers": 30
+    },
+    {
+      "keyword": "evaluation",
+      "papers": 21
+    },
+    {
+      "keyword": "learning",
+      "papers": 51
+    },
+    {
+      "keyword": "dataset",
+      "papers": 11
+    },
+    {
+      "keyword": "system",
+      "papers": 105
+    },
+    {
+      "keyword": "model",
+      "papers": 45
+    }
+  ],
+  "momentum": [
+    {
+      "id": "method",
+      "name": "Method",
+      "total": 49,
+      "recent": 24,
+      "prior": 11,
+      "growth_pct": 118.2,
+      "recent_share": 0.49,
+      "papers_per_month": 2.0,
+      "score": 167.2
+    },
+    {
+      "id": "application",
+      "name": "Application",
+      "total": 204,
+      "recent": 101,
+      "prior": 51,
+      "growth_pct": 98.0,
+      "recent_share": 0.495,
+      "papers_per_month": 8.4,
+      "score": 147.5
+    },
+    {
+      "id": "survey",
+      "name": "Survey",
+      "total": 9,
+      "recent": 0,
+      "prior": 1,
+      "growth_pct": -100.0,
+      "recent_share": 0.0,
+      "papers_per_month": 0.0,
+      "score": -100.0
+    }
+  ],
+  "category_trajectory": {
+    "application": {
+      "2023": 3,
+      "2024": 53,
+      "2025": 50,
+      "2026": 98
+    },
+    "method": {
+      "2023": 2,
+      "2024": 13,
+      "2025": 11,
+      "2026": 23
+    },
+    "survey": {
+      "2012": 3,
+      "2014": 1,
+      "2018": 1,
+      "2020": 2,
+      "2023": 1,
+      "2025": 1
+    }
+  },
+  "keyword_bursts": [
+    {
+      "keyword": "real-world",
+      "recent": 54,
+      "total": 77,
+      "burst_score": 1.47,
+      "recent_share": 0.432
+    },
+    {
+      "keyword": "scalable",
+      "recent": 6,
+      "total": 9,
+      "burst_score": 1.4,
+      "recent_share": 0.048
+    },
+    {
+      "keyword": "autonomous",
+      "recent": 9,
+      "total": 14,
+      "burst_score": 1.35,
+      "recent_share": 0.072
+    },
+    {
+      "keyword": "benchmark",
+      "recent": 3,
+      "total": 5,
+      "burst_score": 1.26,
+      "recent_share": 0.024
+    },
+    {
+      "keyword": "framework",
+      "recent": 30,
+      "total": 55,
+      "burst_score": 1.14,
+      "recent_share": 0.24
+    },
+    {
+      "keyword": "evaluation",
+      "recent": 21,
+      "total": 39,
+      "burst_score": 1.13,
+      "recent_share": 0.168
+    },
+    {
+      "keyword": "learning",
+      "recent": 51,
+      "total": 96,
+      "burst_score": 1.11,
+      "recent_share": 0.408
+    },
+    {
+      "keyword": "dataset",
+      "recent": 11,
+      "total": 21,
+      "burst_score": 1.1,
+      "recent_share": 0.088
+    },
+    {
+      "keyword": "system",
+      "recent": 105,
+      "total": 218,
+      "burst_score": 1.01,
+      "recent_share": 0.84
+    },
+    {
+      "keyword": "model",
+      "recent": 45,
+      "total": 95,
+      "burst_score": 0.99,
+      "recent_share": 0.36
+    },
+    {
+      "keyword": "application",
+      "recent": 95,
+      "total": 204,
+      "burst_score": 0.98,
+      "recent_share": 0.76
+    },
+    {
+      "keyword": "tool",
+      "recent": 38,
+      "total": 81,
+      "burst_score": 0.98,
+      "recent_share": 0.304
+    },
+    {
+      "keyword": "analysis",
+      "recent": 34,
+      "total": 73,
+      "burst_score": 0.98,
+      "recent_share": 0.272
+    },
+    {
+      "keyword": "review",
+      "recent": 38,
+      "total": 84,
+      "burst_score": 0.95,
+      "recent_share": 0.304
+    },
+    {
+      "keyword": "method",
+      "recent": 45,
+      "total": 111,
+      "burst_score": 0.85,
+      "recent_share": 0.36
+    }
+  ],
+  "source_breakdown": {
+    "arxiv": 3,
+    "doi": 242,
+    "other": 17
+  },
+  "venues": [
+    {
+      "name": "Zenodo (CERN European Organization for Nuclear Research)",
+      "papers": 56
+    },
+    {
+      "name": "Cambridge University Press eBooks",
+      "papers": 27
+    },
+    {
+      "name": "CRC Press eBooks",
+      "papers": 9
+    },
+    {
+      "name": "MED",
+      "papers": 9
+    },
+    {
+      "name": "IntechOpen eBooks",
+      "papers": 5
+    },
+    {
+      "name": "Wiley eBooks",
+      "papers": 3
+    },
+    {
+      "name": "ASEE Annual Conference & Exposition",
+      "papers": 3
+    },
+    {
+      "name": "Iterative International Publishers eBooks",
+      "papers": 2
+    },
+    {
+      "name": "De Gruyter eBooks",
+      "papers": 2
+    },
+    {
+      "name": "Figshare",
+      "papers": 2
+    },
+    {
+      "name": "Lecture notes in computer science",
+      "papers": 2
+    },
+    {
+      "name": "SSRN Electronic Journal",
+      "papers": 2
+    },
+    {
+      "name": "UiTM Institutional Repositories (Universiti Teknologi MARA)",
+      "papers": 2
+    },
+    {
+      "name": "ASA Monitor",
+      "papers": 2
+    },
+    {
+      "name": "CROSBI - Croatian Scientific Bibliography (CroRIS)",
+      "papers": 2
+    }
+  ],
+  "gaps": {
+    "thinnest_cells": [
+      {
+        "cell": "survey/hybrid",
+        "papers": 9
+      },
+      {
+        "cell": "application/non-agentic",
+        "papers": 10
+      },
+      {
+        "cell": "method/agentic",
+        "papers": 49
+      },
+      {
+        "cell": "application/agentic",
+        "papers": 194
+      }
+    ],
+    "white_space": [
+      {
+        "cell": "application/non-agentic",
+        "total": 10,
+        "recent": 10,
+        "recent_share": 1.0
+      }
+    ]
+  },
+  "top_authors": [
+    {
+      "name": "Osvaldo Simeone",
+      "papers": 27
+    },
+    {
+      "name": "DECCAN INTERNATIONAL ACADEMIC PUBLISHERS",
+      "papers": 2
+    },
+    {
+      "name": "Zhang Y",
+      "papers": 2
+    },
+    {
+      "name": "Christopher W. Totten",
+      "papers": 1
+    },
+    {
+      "name": "Haoyu Liu",
+      "papers": 1
+    },
+    {
+      "name": "Dominik Fuchß",
+      "papers": 1
+    },
+    {
+      "name": "Sophie Corallo",
+      "papers": 1
+    },
+    {
+      "name": "Ellen Pearlman",
+      "papers": 1
+    },
+    {
+      "name": "SK. B. A. Bhurhani",
+      "papers": 1
+    },
+    {
+      "name": "Adolfo Benito Narváez Tijerina",
+      "papers": 1
+    },
+    {
+      "name": "Gabriela Carmona Ochoa",
+      "papers": 1
+    },
+    {
+      "name": "Emese Ilyés",
+      "papers": 1
+    },
+    {
+      "name": "Guy Somberg",
+      "papers": 1
+    },
+    {
+      "name": "Alessandro Amaranto",
+      "papers": 1
+    },
+    {
+      "name": "Pasila, Antti",
+      "papers": 1
+    }
+  ]
+}
