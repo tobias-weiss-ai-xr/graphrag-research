@@ -4,11 +4,11 @@
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 3,
-      "subcategories": 4,
-      "total_cells": 12,
-      "filled_cells": 6,
-      "saturation": 50.0,
-      "empty_cells": 6
+      "subcategories": 3,
+      "total_cells": 9,
+      "filled_cells": 4,
+      "saturation": 44.4,
+      "empty_cells": 5
     },
     "analysis_window": {
       "last_12m_start": "2025-12"
@@ -20,8 +20,7 @@
     "survey": 9
   },
   "by_subcategory": {
-    "": 9,
-    "agentic": 243,
+    "agentic": 252,
     "hybrid": 9,
     "non-agentic": 10
   },
@@ -36,12 +35,10 @@
     "2026": 125
   },
   "by_cell": {
-    "application/agentic": 194,
-    "method/agentic": 49,
+    "application/agentic": 202,
+    "method/agentic": 50,
     "application/non-agentic": 10,
-    "survey/hybrid": 9,
-    "application/": 8,
-    "method/": 1
+    "survey/hybrid": 9
   },
   "emerging_themes_12m": [
     {
@@ -319,14 +316,6 @@
   "gaps": {
     "thinnest_cells": [
       {
-        "cell": "method/",
-        "papers": 1
-      },
-      {
-        "cell": "application/",
-        "papers": 8
-      },
-      {
         "cell": "survey/hybrid",
         "papers": 9
       },
@@ -336,11 +325,11 @@
       },
       {
         "cell": "method/agentic",
-        "papers": 49
+        "papers": 50
       },
       {
         "cell": "application/agentic",
-        "papers": 194
+        "papers": 202
       }
     ],
     "white_space": [
@@ -349,12 +338,6 @@
         "total": 10,
         "recent": 10,
         "recent_share": 1.0
-      },
-      {
-        "cell": "application/",
-        "total": 8,
-        "recent": 3,
-        "recent_share": 0.38
       }
     ]
   },

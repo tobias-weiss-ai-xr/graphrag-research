@@ -16,6 +16,7 @@
 ##### 2026
 
 - [2026] **A Practitioner Framework for Evaluating Search Engine Optimization (SEO) Service Providers: Criteria, Red Flags and Measurement for Small and Mid-Sized Businesses in Noida, India** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24492714)]
+- [2026] **Snoika Foundation: Enterprise Architecture Specification & Benchmark Report (2026)** *Figshare* [[paper](https://doi.org/10.6084/m9.figshare.35147899)]
 - [2026] **An Architectural Approach to Level Design** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781003607212)]
 - [2026] **Editorial** *JUCS - Journal of Universal Computer Science* [[paper](https://doi.org/10.3897/jucs.220760)]
 - [2026] **The Human Side of Algorithmic Management: Exploring How Employees Negotiate AI-Driven Performance Monitoring, Autonomy, Privacy, and Workplace Trust** *Journal of Business Insight and Innovation* [[paper](https://doi.org/10.63544/jbii.v5i10.263)]
@@ -83,6 +84,8 @@
 ##### 2026
 
 - [2026] **Agent-Based Modeling in Finance — Living Systems Textbooks, Volume 16** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24863324)]
+- [2026] **Radar Absorbing Materials (RAM) Design** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25242404)]
+- [2026] **PRIVACY PROTECTION TECHNIQUES FOR WEB SEARCH PERSONALIZATION** *JSTE* [[paper](https://doi.org/10.5281/zenodo.25273681)]
 - [2026] **Generative AI and Large Language Models: From Fundamentals to Intelligent Applications: LLMs, Prompt Engineering, RAG, and AI Applications** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24363206)]
 - [2026] **Artificial Intelligence and Machine Learning: Foundations, Algorithms, and Real-World Applications** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24357584)]
 - [2026] **Generative AI in Financial Systems and Banking Forensics** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781003658368-6)]
@@ -90,6 +93,7 @@
 - [2026] **Machine Learning Careers in 2026: Emerging Opportunities, Essential Skills, Industrial Applications, and Future Career Pathways** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24125504)]
 - [2026] **Plaksha University Admissions Explained: Programs, Rounds and Preparation** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24395322)]
 - [2026] **Instamatch365 Login & Sign Up Guide 2026: App, Games and Complete User Guide** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24461372)]
+- [2026] **Survey data on structured data, controlled vocabularies and Linked Open Data in archaeological research practice at the Austrian Archaeological Institute (OeAI), 2026** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24699164)]
 - [2026] **Core Techniques for Semantic Data Lake Systems** *VBN Forskningsportal (Aalborg Universitet)* [[paper](https://doi.org/10.54337/aau860829491)]
 - [2026] **Precision Dentistry** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23729693)]
 - [2026] **A Practical Guide to Choosing a PhD in Data Science in India** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23532170)]
@@ -199,6 +203,7 @@
 - [2025] **Introduction to GIS Programming: A Practical Python Guide to Open Source Geospatial Tools** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19168386)]
 - [2025] **Handbook of Global Philosophies on AI Ethics: Toward Sustainable Futures** *Routledge eBooks* [[paper](https://doi.org/10.1201/9781003585527)]
 - [2025] **UYAMAK: Empowering Model‐Based Design and Simulation Through an Open‐Source Web Platform** *Computer Applications in Engineering Education* [[paper](https://doi.org/10.1002/cae.70056)]
+- [2025] **Speech Sentence Recognition Guidance System** *International journal of advanced smart convergence* [[paper](https://doi.org/10.7236/ijasc.2025.14.2.86)]
 - [2025] **C Programming: Your First Step in C Programming** [[paper](https://doi.org/10.63686/978-81-987694-8-0)]
 - [2025] **Vedic Mathematics: Ancient Wisdom for Modern Calculation** [[paper](https://doi.org/10.63686/978-81-987694-0-4)]
 - [2025] **April Issue Comes with the Beautiful Original and Review Articles like Spring Flowers** *Endocrinology research and practice.* [[paper](https://doi.org/10.5152/erp.2025.25002)]
@@ -223,6 +228,7 @@
 - [2025] **Land and Real Estate Laws** [[paper](https://doi.org/10.36676/978-81-980948-0-3)]
 - [2025] **Charting a New Frontier in Neurology with Artificial Intelligence** *AI in Neurology* [[paper](https://doi.org/10.64187/ain.2025010101)]
 - [2025] **ORGANIZATION OF DATA PROTECTION DURING PROCESSING IN THE APACHE SPARK APPLICATION** *Modern information security* [[paper](https://doi.org/10.31673/2409-7292.2025.014076)]
+- [2025] **Geospatial Technologies:A Comprehensive Guide for Geographers** *HAL* [[paper](https://hal.science/hal-04918749)]
 
 ##### 2024
 
@@ -239,6 +245,7 @@
 - [2024] **Rate transient analysis of multiple wells system producing at constant bottomhole pressures** *Computational energy science.* [[paper](https://doi.org/10.46690/compes.2024.03.03)]
 - [2024] **Recent Progress and Development in Nanostructures [Working Title]** *IntechOpen eBooks* [[paper](https://doi.org/10.5772/intechopen.1004676)]
 - [2024] **Product Design and Testing for Automotive Engineering: Volume II** *SAE International eBooks* [[paper](https://doi.org/10.4271/9781468607697)]
+- [2024] **Neurotwitter** *Brain* [[paper](https://doi.org/10.1093/brain/awae287)]
 - [2024] **The wide-reaching power of technology** *Cell* [[paper](https://doi.org/10.1016/j.cell.2024.07.046)]
 - [2024] **Computational Fluid Dynamics - Analysis, Simulations, and Applications** *IntechOpen eBooks* [[paper](https://doi.org/10.5772/intechopen.1003390)]
 - [2024] **Vortex Dynamics - Theoretical, Experimental and Numerical Approaches** *IntechOpen eBooks* [[paper](https://doi.org/10.5772/intechopen.1003392)]
@@ -250,6 +257,8 @@
 - [2024] **Corrigendum: Picking your brains: where and how neuroscience tools can enhance marketing research** *Frontiers in Neuroscience* [[paper](https://doi.org/10.3389/fnins.2024.1426471)]
 - [2024] **Navigating social media for professional development: Guidance for the NP** *The Nurse Practitioner* [[paper](https://doi.org/10.1097/01.npr.0000000000000186)]
 - [2024] **2023 the 5th International Conference on Modeling, Simulation, Optimization and Algorithm [ICMSOA 2023]** *Journal of Physics Conference Series* [[paper](https://doi.org/10.1088/1742-6596/2755/1/011001)]
+- [2024] **Effective communication skills: What engineers need most and least want** *Journal of Critical Infrastructure Policy* [[paper](https://doi.org/10.1002/jci3.12010)]
+- [2024] **Writing for Pediatric Critical Care Medicine: Editorials and Commentaries** *Pediatric Critical Care Medicine* [[paper](https://doi.org/10.1097/pcc.0000000000003510)]
 - [2024] **Editorial: Smart nanomaterials for biosensing and therapy applications, volume II** *Frontiers in Bioengineering and Biotechnology* [[paper](https://doi.org/10.3389/fbioe.2024.1387969)]
 - [2024] **МЕТОДИ ФУНКЦІОНУВАННЯ ПРИСТРОЇВ IOT З ВИКОРИСТАННЯМ МАШИННОГО НАВЧАННЯ** *Системи управління навігації та зв’язку Збірник наукових праць* [[paper](https://dx.doi.org/10.26906/sunz.2024.2.078)]
 - [2024] **Potential Impact of 5G Technology on Various Aspects of Technology Development** *International Journal of Networks and Systems* [[paper](https://doi.org/10.30534/ijns/2024/031322024)]
