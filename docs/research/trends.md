@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
 **Generated:** 2026-12-20  
-**Window:** since 2025-12 — 134 of 276 papers
+**Window:** since 2025-12 — 132 of 274 papers
 
 ## 🔥 Keyword Bursts
 
@@ -13,22 +13,22 @@
 | benchmark | 4 | 6 | 1.4× |
 | evaluation | 24 | 42 | 1.2× |
 | learning | 52 | 97 | 1.1× |
-| framework | 32 | 59 | 1.1× |
+| framework | 31 | 58 | 1.1× |
 | dataset | 12 | 23 | 1.1× |
-| system | 114 | 232 | 1.0× |
-| application | 103 | 216 | 1.0× |
+| system | 112 | 230 | 1.0× |
+| application | 101 | 214 | 1.0× |
 | model | 50 | 104 | 1.0× |
-| tool | 42 | 87 | 1.0× |
+| tool | 41 | 86 | 1.0× |
+| review | 40 | 87 | 1.0× |
 | analysis | 36 | 77 | 1.0× |
-| method | 51 | 119 | 0.9× |
-| review | 40 | 87 | 0.9× |
+| method | 50 | 118 | 0.9× |
 
 ## 📈 Fastest-Growing Cells
 
 | Cell | Recent | Total | Recent Share |
 |------|--------|-------|--------------|
 | `application/non-agentic` | 10 | 10 | 100% |
-| `application/` | 5 | 5 | 100% |
+| `application/` | 3 | 3 | 100% |
 | `method/agentic` | 25 | 50 | 50% |
 | `application/agentic` | 94 | 202 | 47% |
 

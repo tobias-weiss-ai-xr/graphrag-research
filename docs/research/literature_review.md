@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2026-12-20  
-**Corpus:** 276 papers across 3 categories
+**Corpus:** 274 papers across 3 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,7 +11,7 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Applications | 217 |
+| 1 | Applications | 215 |
 | 2 | Methods & Architectures | 50 |
 | 3 | Surveys & Taxonomies | 9 |
 
@@ -25,7 +25,7 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Method | 50 | 25 | 11 | +127% | 50% | 2.1 |
-| Application | 217 | 109 | 53 | +106% | 50% | 9.1 |
+| Application | 215 | 107 | 53 | +102% | 50% | 8.9 |
 | Survey | 9 | 0 | 1 | -100% | 0% | 0.0 |
 
 ---
@@ -34,7 +34,7 @@
 
 | Cell | Papers |
 |------|--------:|
-| `application/` | 5 |
+| `application/` | 3 |
 | `survey/hybrid` | 9 |
 | `application/non-agentic` | 10 |
 | `method/agentic` | 50 |
@@ -47,7 +47,7 @@
 
 ### Applications (`application`)
 
-**Corpus size:** 217 papers
+**Corpus size:** 215 papers
 
 **Recent papers:**
 

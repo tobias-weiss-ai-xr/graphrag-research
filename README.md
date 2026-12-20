@@ -197,14 +197,14 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**276 papers** across **3 categories**.  
+**274 papers** across **3 categories**.  
 Sources: **arXiv** 3 (1%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| application | **217** | 109 | ████████████ |
+| application | **215** | 107 | ████████████ |
 | method | **50** | 25 | ███░░░░░░░░░ |
 | survey | **9** | 0 | █░░░░░░░░░░░ |
 
@@ -219,28 +219,28 @@ Sources: **arXiv** 3 (1%).
 | 2023 | 6 | █░░░░░░░░░░░ |
 | 2024 | 69 | ██████░░░░░░ |
 | 2025 | 64 | ██████░░░░░░ |
-| 2026 | 130 | ████████████ |
+| 2026 | 128 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
 | Method | 50 | 2.1/mo | 50% | 177 |
-| Application | 217 | 9.1/mo | 50% | 156 |
+| Application | 215 | 8.9/mo | 50% | 152 |
 | Survey | 9 | 0.0/mo | 0% | -100 |
 
 ### Trending keywords
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| real-world | 55 | 1.43 |
-| autonomous | 10 | 1.37 |
-| scalable | 6 | 1.37 |
-| benchmark | 4 | 1.37 |
-| evaluation | 24 | 1.18 |
-| framework | 32 | 1.12 |
-| learning | 52 | 1.1 |
-| dataset | 12 | 1.07 |
+| real-world | 55 | 1.45 |
+| autonomous | 10 | 1.38 |
+| scalable | 6 | 1.38 |
+| benchmark | 4 | 1.38 |
+| evaluation | 24 | 1.19 |
+| learning | 52 | 1.11 |
+| framework | 31 | 1.11 |
+| dataset | 12 | 1.08 |
 
 ### Top venues
 
@@ -261,7 +261,7 @@ Sources: **arXiv** 3 (1%).
 
 | Cell | Papers |
 |------|--------|
-| `application/` | 5 |
+| `application/` | 3 |
 | `survey/hybrid` | 9 |
 | `application/non-agentic` | 10 |
 | `method/agentic` | 50 |
