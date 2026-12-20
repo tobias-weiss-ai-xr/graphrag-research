@@ -71,14 +71,9 @@
  ],
  "subcategories": [
   {
-   "id": "",
-   "name": "",
-   "count": 3
-  },
-  {
    "id": "agentic",
    "name": "Agentic",
-   "count": 252
+   "count": 255
   },
   {
    "id": "hybrid",
@@ -1170,7 +1165,7 @@
   [
    "2026-04",
    "application",
-   ""
+   "agentic"
   ],
   [
    "2026-04",
@@ -1210,7 +1205,7 @@
   [
    "2026-05",
    "application",
-   ""
+   "agentic"
   ],
   [
    "2026-05",
@@ -1445,7 +1440,7 @@
   [
    "2026-12",
    "application",
-   ""
+   "agentic"
   ],
   [
    "2026-12",
