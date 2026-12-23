@@ -22,11 +22,13 @@
 - [2026] **The Human Side of Algorithmic Management: Exploring How Employees Negotiate AI-Driven Performance Monitoring, Autonomy, Privacy, and Workplace Trust** *Journal of Business Insight and Innovation* [[paper](https://doi.org/10.63544/jbii.v5i10.263)]
 - [2026] **Syllabus: Community Engaged Research** *TigerPrints (Clemson University)* [[paper](https://open.clemson.edu/ilyes/3)]
 - [2026] **Fruiting under pressure—the 33rd meeting of the Fungal Genetics Conference** *G3 Genes Genomes Genetics* [[paper](https://doi.org/10.1093/g3journal/jkag246)]
+- [2026] **RESULTS | v0.1.0** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22762011)]
 - [2026] **PREreview of "Data Security in AI Healthcare Applications: Challenges and Innovative Methods"** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21716443)]
 - [2026] **Анонс номера 3(60)-2026** *Beneficium* [[paper](https://beneficium.pro/index.php/beneficium/article/view/679)]
 - [2026] **My Journey from 350-401 Dumps to Real Exam Readiness** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20109446)]
 - [2026] **API-CENTRIC AND INTEGRATION-DRIVEN DEVELOPMENT** *Iterative International Publishers eBooks* [[paper](https://doi.org/10.58532/nbennur3156c8)]
 - [2026] **How I Passed the SAP-C02 AWS Certified Solutions Architect – Professional Exam Using CERTIFICATION EXAM Quizzes** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20083267)]
+- [2026] **Post-Acute Infection Syndromes as Modulated Low-Scale System States: A Systems-Level Hypothesis Framework for Microcirculatory Exchange, Functional Scaling Loss, and Diagnostic Blind Spots in PAIS** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20415041)]
 - [2026] **Persistent Context in Financial Services AI: Why Stateless AI Tools Are Failing APAC Relationship Bankers** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19642524)]
 - [2026] **My Journey to Pass AZ-120: How I Prepared for Microsoft Azure for SAP Workloads Specialty** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19754700)]
 - [2026] **Advanced Analytics & Measurement: Revenue Attribution, Forecasting, and Algorithm Update Analysis as Engineering Disciplines** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19805825)]
@@ -87,6 +89,8 @@
 - [2026] **Radar Absorbing Materials (RAM) Design** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25242404)]
 - [2026] **PRIVACY PROTECTION TECHNIQUES FOR WEB SEARCH PERSONALIZATION** *JSTE* [[paper](https://doi.org/10.5281/zenodo.25273681)]
 - [2026] **Development of microencapsulated herbal-finished fabric to provide functional skin protection for construction workers who are frequently exposed to cement, alkaline substances and environmental conditions.** *Open Science Framework* [[paper](https://doi.org/10.17605/osf.io/sdr4q)]
+- [2026] **IT Assignment Help for Technology Concepts and Practical Learning** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25406777)]
+- [2026] **sanyamjainprogrammer/StudyOS: StudyOS** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25416083)]
 - [2026] **Generative AI and Large Language Models: From Fundamentals to Intelligent Applications: LLMs, Prompt Engineering, RAG, and AI Applications** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24363206)]
 - [2026] **Artificial Intelligence and Machine Learning: Foundations, Algorithms, and Real-World Applications** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24357584)]
 - [2026] **Generative AI in Financial Systems and Banking Forensics** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781003658368-6)]
@@ -95,6 +99,7 @@
 - [2026] **Plaksha University Admissions Explained: Programs, Rounds and Preparation** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24395322)]
 - [2026] **Instamatch365 Login & Sign Up Guide 2026: App, Games and Complete User Guide** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24461372)]
 - [2026] **Survey data on structured data, controlled vocabularies and Linked Open Data in archaeological research practice at the Austrian Archaeological Institute (OeAI), 2026** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24699164)]
+- [2026] **Questioning AI: Four Perspectives** *Proceedings of the ALISE Annual Conference* [[paper](https://doi.org/10.21900/j.alise.2026.2550)]
 - [2026] **Core Techniques for Semantic Data Lake Systems** *VBN Forskningsportal (Aalborg Universitet)* [[paper](https://doi.org/10.54337/aau860829491)]
 - [2026] **Precision Dentistry** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23729693)]
 - [2026] **A Practical Guide to Choosing a PhD in Data Science in India** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23532170)]
@@ -177,6 +182,7 @@
 - [2026] **PEER - An Open Source Self Help Research Tool for Scientific and Mathematical Formula Analysis** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18321202)]
 - [2026] **Networks and Security BY Dr. N. Prathap, Dr. V. Rajakani, Dr. R. Rajaganapathi, Mr. R. Hariharan** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18595940)]
 - [2026] **Evaluating the effectiveness of remote digital tutoring through Illuminated Devices** *Gerontechnology* [[paper](https://doi.org/10.4017/gt.2026.25.2.1382.3)]
+- [2026] **Advanced Electronic Packaging Fundamentals, Materials and Processing** [[paper](https://doi.org/10.58915/bk2025.035)]
 
 ##### 2025
 
