@@ -99,7 +99,6 @@
 - [2026] **Plaksha University Admissions Explained: Programs, Rounds and Preparation** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24395322)]
 - [2026] **Instamatch365 Login & Sign Up Guide 2026: App, Games and Complete User Guide** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24461372)]
 - [2026] **Survey data on structured data, controlled vocabularies and Linked Open Data in archaeological research practice at the Austrian Archaeological Institute (OeAI), 2026** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24699164)]
-- [2026] **Questioning AI: Four Perspectives** *Proceedings of the ALISE Annual Conference* [[paper](https://doi.org/10.21900/j.alise.2026.2550)]
 - [2026] **Core Techniques for Semantic Data Lake Systems** *VBN Forskningsportal (Aalborg Universitet)* [[paper](https://doi.org/10.54337/aau860829491)]
 - [2026] **Precision Dentistry** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23729693)]
 - [2026] **A Practical Guide to Choosing a PhD in Data Science in India** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23532170)]
@@ -182,7 +181,6 @@
 - [2026] **PEER - An Open Source Self Help Research Tool for Scientific and Mathematical Formula Analysis** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18321202)]
 - [2026] **Networks and Security BY Dr. N. Prathap, Dr. V. Rajakani, Dr. R. Rajaganapathi, Mr. R. Hariharan** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18595940)]
 - [2026] **Evaluating the effectiveness of remote digital tutoring through Illuminated Devices** *Gerontechnology* [[paper](https://doi.org/10.4017/gt.2026.25.2.1382.3)]
-- [2026] **Advanced Electronic Packaging Fundamentals, Materials and Processing** [[paper](https://doi.org/10.58915/bk2025.035)]
 
 ##### 2025
 

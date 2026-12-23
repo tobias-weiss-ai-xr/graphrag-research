@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2026-12-23  
-**Corpus:** 280 papers across 3 categories
+**Corpus:** 278 papers across 3 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,12 +11,12 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Applications | 219 |
+| 1 | Applications | 217 |
 | 2 | Methods & Architectures | 52 |
 | 3 | Surveys & Taxonomies | 9 |
 
 **Time span:** 2012–2026 (median year 2023)
-**Dominant aspects:** Agentic (261), Non-Agentic (10), Hybrid (9)
+**Dominant aspects:** Agentic (259), Non-Agentic (10), Hybrid (9)
 
 ---
 
@@ -25,7 +25,7 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Method | 52 | 27 | 11 | +146% | 52% | 2.2 |
-| Application | 219 | 111 | 53 | +109% | 51% | 9.2 |
+| Application | 217 | 109 | 53 | +106% | 50% | 9.1 |
 | Survey | 9 | 0 | 1 | -100% | 0% | 0.0 |
 
 ---
@@ -37,7 +37,7 @@
 | `survey/hybrid` | 9 |
 | `application/non-agentic` | 10 |
 | `method/agentic` | 52 |
-| `application/agentic` | 209 |
+| `application/agentic` | 207 |
 
 ---
 
@@ -46,7 +46,7 @@
 
 ### Applications (`application`)
 
-**Corpus size:** 219 papers
+**Corpus size:** 217 papers
 
 **Recent papers:**
 
