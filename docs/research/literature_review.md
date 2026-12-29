@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-28  
-**Corpus:** 278 papers across 3 categories
+**Generated:** 2026-12-29  
+**Corpus:** 314 papers across 4 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,12 +11,13 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Applications | 217 |
+| 1 | Applications | 241 |
 | 2 | Methods & Architectures | 52 |
-| 3 | Surveys & Taxonomies | 9 |
+| 3 | Evaluation & Benchmarks | 12 |
+| 4 | Surveys & Taxonomies | 9 |
 
-**Time span:** 2012–2026 (median year 2023)
-**Dominant aspects:** Agentic (259), Non-Agentic (10), Hybrid (9)
+**Time span:** 2012–2026 (median year 2021)
+**Dominant aspects:** Agentic (283), Hybrid (21), Non-Agentic (10)
 
 ---
 
@@ -25,7 +26,8 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Method | 52 | 27 | 11 | +146% | 52% | 2.2 |
-| Application | 217 | 109 | 53 | +106% | 50% | 9.1 |
+| Application | 241 | 125 | 57 | +119% | 52% | 10.4 |
+| Evaluation | 12 | 1 | 1 | +0% | 8% | 0.1 |
 | Survey | 9 | 0 | 1 | -100% | 0% | 0.0 |
 
 ---
@@ -36,8 +38,9 @@
 |------|--------:|
 | `survey/hybrid` | 9 |
 | `application/non-agentic` | 10 |
+| `evaluation/hybrid` | 12 |
 | `method/agentic` | 52 |
-| `application/agentic` | 207 |
+| `application/agentic` | 231 |
 
 ---
 
@@ -46,7 +49,7 @@
 
 ### Applications (`application`)
 
-**Corpus size:** 217 papers
+**Corpus size:** 241 papers
 
 **Recent papers:**
 
@@ -65,6 +68,18 @@
 - [2026-11] A Practitioner Framework for Evaluating Search Engine Optimization (SEO) Service Providers: Cri — https://doi.org/10.5281/zenodo.24492714
 - [2026-11] Snoika Foundation: Enterprise Architecture Specification & Benchmark Report (2026) — https://doi.org/10.6084/m9.figshare.35147899
 - [2026-10] An Architectural Approach to Level Design — https://doi.org/10.1201/9781003607212
+
+---
+
+### Evaluation & Benchmarks (`evaluation`)
+
+**Corpus size:** 12 papers
+
+**Recent papers:**
+
+- [2026-01] Your Benchmark Is Not Saturated: Reviving Multiple-Choice Evaluation with Answer Pooling — https://arxiv.org/abs/2609.37494
+- [2025-01] Toward Generalizable Evaluation in the LLM Era: A Survey Beyond Benchmarks — https://arxiv.org/abs/2504.18838
+- [2024-01] LVLM-EHub: A Comprehensive Evaluation Benchmark for Large Vision-Language Models — https://doi.org/10.1109/tpami.2024.3507000
 
 ---
 

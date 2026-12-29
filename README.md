@@ -197,15 +197,16 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**278 papers** across **3 categories**.  
-Sources: **arXiv** 3 (1%).  
+**314 papers** across **4 categories**.  
+Sources: **arXiv** 7 (2%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| application | **217** | 109 | ████████████ |
+| application | **241** | 125 | ████████████ |
 | method | **52** | 27 | ███░░░░░░░░░ |
+| evaluation | **12** | 1 | █░░░░░░░░░░░ |
 | survey | **9** | 0 | █░░░░░░░░░░░ |
 
 ### By year
@@ -213,40 +214,44 @@ Sources: **arXiv** 3 (1%).
 | Year | Papers | |
 |------|--------|-|
 | 2012 | 3 | █░░░░░░░░░░░ |
-| 2014 | 1 | █░░░░░░░░░░░ |
+| 2014 | 2 | █░░░░░░░░░░░ |
+| 2017 | 2 | █░░░░░░░░░░░ |
 | 2018 | 1 | █░░░░░░░░░░░ |
 | 2020 | 2 | █░░░░░░░░░░░ |
-| 2023 | 6 | █░░░░░░░░░░░ |
-| 2024 | 69 | ██████░░░░░░ |
-| 2025 | 64 | ██████░░░░░░ |
-| 2026 | 132 | ████████████ |
+| 2021 | 1 | █░░░░░░░░░░░ |
+| 2022 | 1 | █░░░░░░░░░░░ |
+| 2023 | 8 | █░░░░░░░░░░░ |
+| 2024 | 76 | ██████░░░░░░ |
+| 2025 | 69 | ██████░░░░░░ |
+| 2026 | 149 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
 | Method | 52 | 2.2/mo | 52% | 197 |
-| Application | 217 | 9.1/mo | 50% | 156 |
+| Application | 241 | 10.4/mo | 52% | 171 |
+| Evaluation | 12 | 0.1/mo | 8% | 8 |
 | Survey | 9 | 0.0/mo | 0% | -100 |
 
 ### Trending keywords
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| benchmark | 5 | 1.46 |
-| real-world | 55 | 1.42 |
-| autonomous | 10 | 1.36 |
-| scalable | 6 | 1.36 |
-| evaluation | 24 | 1.17 |
-| learning | 53 | 1.11 |
-| framework | 32 | 1.11 |
-| dataset | 12 | 1.07 |
+| real-world | 60 | 1.47 |
+| scalable | 7 | 1.44 |
+| autonomous | 10 | 1.21 |
+| framework | 38 | 1.16 |
+| learning | 61 | 1.14 |
+| dataset | 15 | 1.14 |
+| evaluation | 30 | 1.1 |
+| system | 131 | 1.05 |
 
 ### Top venues
 
 | Venue | Papers |
 |-------|--------|
-| Zenodo (CERN European Organization for Nuclear Research) | 62 |
+| Zenodo (CERN European Organization for Nuclear Research) | 73 |
 | Cambridge University Press eBooks | 27 |
 | CRC Press eBooks | 9 |
 | MED | 9 |
@@ -254,8 +259,8 @@ Sources: **arXiv** 3 (1%).
 | Figshare | 3 |
 | Wiley eBooks | 3 |
 | ASEE Annual Conference & Exposition | 3 |
+| arXiv | 3 |
 | Iterative International Publishers eBooks | 2 |
-| De Gruyter eBooks | 2 |
 
 ### Research gaps (thinnest cells)
 
@@ -263,8 +268,9 @@ Sources: **arXiv** 3 (1%).
 |------|--------|
 | `survey/hybrid` | 9 |
 | `application/non-agentic` | 10 |
+| `evaluation/hybrid` | 12 |
 | `method/agentic` | 52 |
-| `application/agentic` | 207 |
+| `application/agentic` | 231 |
 
 *Generated 2026-12 by `scripts/standard_stats.py`.*
 
