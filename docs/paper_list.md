@@ -6,6 +6,7 @@
   - [Agentic](#agentic)
   - [Non-Agentic](#non-agentic)
 - [📚 Evaluation & Benchmarks](#evaluation-&-benchmarks)
+  - [Hybrid](#hybrid)
 - [📚 Surveys & Taxonomies](#surveys-&-taxonomies)
   - [Hybrid](#hybrid)
 
@@ -99,6 +100,7 @@
 - [2026] **Plaksha University Admissions Explained: Programs, Rounds and Preparation** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24395322)]
 - [2026] **Instamatch365 Login & Sign Up Guide 2026: App, Games and Complete User Guide** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24461372)]
 - [2026] **Survey data on structured data, controlled vocabularies and Linked Open Data in archaeological research practice at the Austrian Archaeological Institute (OeAI), 2026** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24699164)]
+- [2026] **Questioning AI: Four Perspectives** *Proceedings of the ALISE Annual Conference* [[paper](https://doi.org/10.21900/j.alise.2026.2550)]
 - [2026] **Core Techniques for Semantic Data Lake Systems** *VBN Forskningsportal (Aalborg Universitet)* [[paper](https://doi.org/10.54337/aau860829491)]
 - [2026] **Precision Dentistry** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23729693)]
 - [2026] **A Practical Guide to Choosing a PhD in Data Science in India** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23532170)]
@@ -181,6 +183,7 @@
 - [2026] **PEER - An Open Source Self Help Research Tool for Scientific and Mathematical Formula Analysis** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18321202)]
 - [2026] **Networks and Security BY Dr. N. Prathap, Dr. V. Rajakani, Dr. R. Rajaganapathi, Mr. R. Hariharan** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18595940)]
 - [2026] **Evaluating the effectiveness of remote digital tutoring through Illuminated Devices** *Gerontechnology* [[paper](https://doi.org/10.4017/gt.2026.25.2.1382.3)]
+- [2026] **Advanced Electronic Packaging Fundamentals, Materials and Processing** [[paper](https://doi.org/10.58915/bk2025.035)]
 
 ##### 2025
 
@@ -322,6 +325,46 @@
 [⬆ Back to top](#paper-list)
 
 ### Evaluation & Benchmarks
+
+#### Hybrid
+
+##### 2026
+
+- [2026] **Your Benchmark Is Not Saturated: Reviving Multiple-Choice Evaluation with Answer Pooling** *King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)* [[paper](https://doi.org/10.48550/arxiv.2609.37494)]
+
+##### 2025
+
+- [2025] **Toward Generalizable Evaluation in the LLM Era: A Survey Beyond Benchmarks** *arXiv* [[paper](https://doi.org/10.48550/arxiv.2504.18838)]
+
+##### 2024
+
+- [2024] **LVLM-EHub: A Comprehensive Evaluation Benchmark for Large Vision-Language Models** *IEEE Transactions on Pattern Analysis and Machine Intelligence* [[paper](https://doi.org/10.1109/tpami.2024.3507000)]
+- [2024] **M4GT-Bench: Evaluation Benchmark for Black-Box Machine-Generated Text Detection** *Proceedings of the conference - Association for Computational Linguistics. Meeting* [[paper](https://doi.org/10.18653/v1/2024.acl-long.218)]
+- [2024] **FrontierMath: A Benchmark for Evaluating Advanced Mathematical Reasoning in AI** *arXiv* [[paper](https://doi.org/10.48550/arxiv.2411.04872)]
+
+##### 2023
+
+- [2023] **Don't Make Your LLM an Evaluation Benchmark Cheater** *arXiv* [[paper](https://doi.org/10.48550/arxiv.2311.01964)]
+- [2023] **HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models** *Conference on Empirical Methods in Natural Language Processing (EMNLP)* [[paper](https://doi.org/10.18653/v1/2023.emnlp-main.397)]
+
+##### 2022
+
+- [2022] **A Unified Evaluation of Textual Backdoor Learning: Frameworks and Benchmarks** *neural information processing systems* [[paper](https://doi.org/10.52202/068431-0362)]
+
+##### 2021
+
+- [2021] **Stance Detection Benchmark: How Robust is Your Stance Detection?** *Künstliche Intell.* [[paper](https://doi.org/10.1007/s13218-021-00714-w)]
+
+##### 2017
+
+- [2017] **PMLB: a large benchmark suite for machine learning evaluation and comparison** *BioData Mining* [[paper](https://doi.org/10.1186/s13040-017-0154-4)]
+- [2017] **HPatches: A Benchmark and Evaluation of Handcrafted and Learned Local Descriptors** *IEEE Transactions on Pattern Analysis and Machine Intelligence* [[paper](https://doi.org/10.1109/tpami.2019.2915233)]
+
+##### 2014
+
+- [2014] **A Benchmark Dataset for Automatic Detection of Claims and Evidence in the Context of Controversial Topics** *Workshop on Argument Mining (ArgMining)* [[paper](https://doi.org/10.3115/v1/w14-2109)]
+
+[⬆ Back to top](#paper-list)
 
 ### Surveys & Taxonomies
 
