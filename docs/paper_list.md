@@ -117,6 +117,7 @@
 - [2026] **Artificial Intelligence for Next-Generation Healthcare: A Comprehensive Review of Algorithms, Applications, Architectures, Opportunities, Challenges, and Future Directions** *Bioscience Biotechnology Research Communications* [[paper](https://doi.org/10.21786/bbrc/19.3.11)]
 - [2026] **Artificial Intelligence in Education: Principles, Applications, Challenges, and Future Perspectives** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23058224)]
 - [2026] **Closing the gap between knowledge and application: a call for consensus, practice-oriented sport nutrition assessment tools among youth athletes** *Frontiers in Nutrition* [[paper](https://doi.org/10.3389/fnut.2026.1924608)]
+- [2026] **Choosing an Eye Specialist in Chennai: What You Need to Know** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22249017)]
 - [2026] **Fine-Tuning Your Understanding of Oscillometry** *CHEST Pulmonary* [[paper](https://doi.org/10.1016/j.chpulm.2026.100296)]
 - [2026] **CAMPUS HIRE: Your Personal Guide for Campus Recruitment** *International Conference on Inventive Systems and Control (ICISC)* [[paper](https://doi.org/10.1109/icisc69558.2026.11681703)]
 - [2026] **Ethical Hacking and Network Security Essentials** [[paper](https://doi.org/10.70593/978-81-69589-86-4)]

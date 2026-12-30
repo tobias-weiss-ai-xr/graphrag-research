@@ -197,14 +197,14 @@ To instantiate a new topic: `python3 scripts/setup_new_topic.py --name "Your Top
 
 ## 📊 Corpus Statistics
 
-**314 papers** across **4 categories**.  
+**315 papers** across **4 categories**.  
 Sources: **arXiv** 7 (2%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| application | **241** | 125 | ████████████ |
+| application | **242** | 126 | ████████████ |
 | method | **52** | 27 | ███░░░░░░░░░ |
 | evaluation | **12** | 1 | █░░░░░░░░░░░ |
 | survey | **9** | 0 | █░░░░░░░░░░░ |
@@ -223,14 +223,14 @@ Sources: **arXiv** 7 (2%).
 | 2023 | 8 | █░░░░░░░░░░░ |
 | 2024 | 76 | ██████░░░░░░ |
 | 2025 | 69 | ██████░░░░░░ |
-| 2026 | 149 | ████████████ |
+| 2026 | 150 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
 | Method | 52 | 2.2/mo | 52% | 197 |
-| Application | 241 | 10.4/mo | 52% | 171 |
+| Application | 242 | 10.5/mo | 52% | 173 |
 | Evaluation | 12 | 0.1/mo | 8% | 8 |
 | Survey | 9 | 0.0/mo | 0% | -100 |
 
@@ -238,20 +238,20 @@ Sources: **arXiv** 7 (2%).
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| real-world | 60 | 1.47 |
-| scalable | 7 | 1.44 |
-| autonomous | 10 | 1.21 |
+| real-world | 60 | 1.46 |
+| scalable | 7 | 1.43 |
+| autonomous | 10 | 1.2 |
 | framework | 38 | 1.16 |
-| learning | 61 | 1.14 |
 | dataset | 15 | 1.14 |
+| learning | 61 | 1.13 |
 | evaluation | 30 | 1.1 |
-| system | 131 | 1.05 |
+| system | 132 | 1.05 |
 
 ### Top venues
 
 | Venue | Papers |
 |-------|--------|
-| Zenodo (CERN European Organization for Nuclear Research) | 73 |
+| Zenodo (CERN European Organization for Nuclear Research) | 74 |
 | Cambridge University Press eBooks | 27 |
 | CRC Press eBooks | 9 |
 | MED | 9 |
@@ -270,7 +270,7 @@ Sources: **arXiv** 7 (2%).
 | `application/non-agentic` | 10 |
 | `evaluation/hybrid` | 12 |
 | `method/agentic` | 52 |
-| `application/agentic` | 231 |
+| `application/agentic` | 232 |
 
 *Generated 2026-12 by `scripts/standard_stats.py`.*
 
