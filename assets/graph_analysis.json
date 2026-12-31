@@ -3,23 +3,23 @@
   {
    "id": "application",
    "name": "Applications",
-   "count": 243,
+   "count": 241,
    "trajectory": {
     "2023": 3,
     "2024": 60,
     "2025": 56,
-    "2026": 124
+    "2026": 122
    },
    "momentum": {
     "id": "application",
     "name": "Application",
-    "total": 243,
-    "recent": 127,
+    "total": 241,
+    "recent": 125,
     "prior": 57,
-    "growth_pct": 122.8,
-    "recent_share": 0.523,
-    "papers_per_month": 10.6,
-    "score": 175.1
+    "growth_pct": 119.3,
+    "recent_share": 0.519,
+    "papers_per_month": 10.4,
+    "score": 171.2
    }
   },
   {
@@ -99,7 +99,7 @@
   {
    "id": "agentic",
    "name": "Agentic",
-   "count": 285
+   "count": 283
   },
   {
    "id": "hybrid",
@@ -1006,11 +1006,6 @@
   [
    "2026-01",
    "application",
-   "agentic"
-  ],
-  [
-   "2026-01",
-   "application",
    "non-agentic"
   ],
   [
@@ -1630,11 +1625,6 @@
   ],
   [
    "2026-11",
-   "application",
-   "agentic"
-  ],
-  [
-   "2026-11",
    "method",
    "agentic"
   ],
@@ -1761,106 +1751,106 @@
    "keyword": "real-world",
    "recent": 60,
    "total": 84,
-   "burst_score": 1.46,
-   "recent_share": 0.3871
+   "burst_score": 1.47,
+   "recent_share": 0.3922
   },
   {
    "keyword": "scalable",
    "recent": 7,
    "total": 10,
-   "burst_score": 1.43,
-   "recent_share": 0.0452
+   "burst_score": 1.44,
+   "recent_share": 0.0458
   },
   {
    "keyword": "autonomous",
    "recent": 10,
    "total": 17,
-   "burst_score": 1.2,
-   "recent_share": 0.0645
+   "burst_score": 1.21,
+   "recent_share": 0.0654
   },
   {
    "keyword": "framework",
-   "recent": 38,
-   "total": 67,
-   "burst_score": 1.16,
-   "recent_share": 0.2452
+   "recent": 37,
+   "total": 66,
+   "burst_score": 1.15,
+   "recent_share": 0.2418
   },
   {
    "keyword": "learning",
    "recent": 61,
    "total": 110,
-   "burst_score": 1.13,
-   "recent_share": 0.3935
+   "burst_score": 1.14,
+   "recent_share": 0.3987
   },
   {
    "keyword": "dataset",
    "recent": 15,
    "total": 27,
-   "burst_score": 1.13,
-   "recent_share": 0.0968
+   "burst_score": 1.14,
+   "recent_share": 0.098
   },
   {
    "keyword": "evaluation",
    "recent": 31,
    "total": 57,
-   "burst_score": 1.11,
-   "recent_share": 0.2
+   "burst_score": 1.12,
+   "recent_share": 0.2026
   },
   {
    "keyword": "system",
-   "recent": 133,
-   "total": 259,
+   "recent": 131,
+   "total": 257,
    "burst_score": 1.05,
-   "recent_share": 0.8581
+   "recent_share": 0.8562
   },
   {
    "keyword": "model",
    "recent": 61,
    "total": 120,
    "burst_score": 1.04,
-   "recent_share": 0.3935
+   "recent_share": 0.3987
   },
   {
    "keyword": "analysis",
    "recent": 45,
    "total": 89,
-   "burst_score": 1.03,
-   "recent_share": 0.2903
+   "burst_score": 1.04,
+   "recent_share": 0.2941
   },
   {
    "keyword": "application",
-   "recent": 120,
-   "total": 241,
-   "burst_score": 1.02,
-   "recent_share": 0.7742
+   "recent": 118,
+   "total": 239,
+   "burst_score": 1.01,
+   "recent_share": 0.7712
   },
   {
    "keyword": "tool",
-   "recent": 49,
-   "total": 99,
+   "recent": 48,
+   "total": 98,
    "burst_score": 1.01,
-   "recent_share": 0.3161
+   "recent_share": 0.3137
   },
   {
    "keyword": "review",
    "recent": 48,
    "total": 101,
-   "burst_score": 0.97,
-   "recent_share": 0.3097
+   "burst_score": 0.98,
+   "recent_share": 0.3137
   },
   {
    "keyword": "method",
-   "recent": 62,
-   "total": 134,
+   "recent": 61,
+   "total": 133,
    "burst_score": 0.94,
-   "recent_share": 0.4
+   "recent_share": 0.3987
   },
   {
    "keyword": "benchmark",
    "recent": 10,
    "total": 23,
    "burst_score": 0.89,
-   "recent_share": 0.0645
+   "recent_share": 0.0654
   }
  ]
 }
