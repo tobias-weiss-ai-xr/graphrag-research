@@ -95,6 +95,7 @@
 - [2026] **ASHP Summit on Pharmacy Workforce Transformation in the Age of AI** *American Journal of Health-System Pharmacy* [[paper](https://doi.org/10.1093/ajhp/zxag375)]
 - [2026] **The 3rd International Symposium on Advanced Energy Materials and Next-Generation Storage Technologies (AEMST 2027)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25586118)]
 - [2026] **Engineering Mathematics -ll** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25663284)]
+- [2026] **PREreview of "ContinuityBench: A Benchmark and Systems Study of Stateful Failover in Multi-Provider LLM Routing"** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25772455)]
 - [2026] **Generative AI and Large Language Models: From Fundamentals to Intelligent Applications: LLMs, Prompt Engineering, RAG, and AI Applications** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24363206)]
 - [2026] **Artificial Intelligence and Machine Learning: Foundations, Algorithms, and Real-World Applications** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24357584)]
 - [2026] **Generative AI in Financial Systems and Banking Forensics** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781003658368-6)]
